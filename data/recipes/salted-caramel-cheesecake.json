@@ -1,0 +1,165 @@
+{
+  "id": "salted-caramel-cheesecake",
+  "title": "Salted Caramel Cheesecake",
+  "source_url": "https://www.facebook.com/61589642145378/videos/cheesecake-caramel-beurre-sal%C3%A9-ingr%C3%A9dientscaramel-au-beurre-sal%C3%A9-120-g-de-sucre-/2299623627469111/",
+  "source_name": "Celia On est Gourmands",
+  "source_site": "Celia On est Gourmands",
+  "source_author": "Celia On est Gourmands",
+  "summary": "Salted butter caramel is cooked to amber and cooled, while a speculoos or petit-beurre crust is pressed into molds and chilled. The filling is cheese whisked with vanilla and powdered sugar, then folded with stiff whipped cream.",
+  "tags": [
+    "dessert",
+    "cheesecake",
+    "caramel",
+    "no-bake",
+    "salted-caramel"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": null,
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Salted caramel",
+      "items": [
+        {
+          "original_text": "120 g sugar",
+          "name": "sugar",
+          "quantity": 120,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "80 g heavy cream",
+          "name": "heavy cream",
+          "quantity": 80,
+          "unit": "g",
+          "notes": "French: crème liquide entière"
+        },
+        {
+          "original_text": "50 g semi-salted butter (beurre demi-sel)",
+          "name": "semi-salted butter",
+          "quantity": 50,
+          "unit": "g",
+          "notes": "beurre demi-sel; the creator's English list says unsalted butter"
+        }
+      ]
+    },
+    {
+      "group": "Biscuit",
+      "items": [
+        {
+          "original_text": "250 g speculoos biscuits or petit-beurre biscuits",
+          "name": "speculoos biscuits or petit-beurre biscuits",
+          "quantity": 250,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "100 g melted butter",
+          "name": "butter",
+          "quantity": 100,
+          "unit": "g",
+          "notes": "melted"
+        }
+      ]
+    },
+    {
+      "group": "Cheesecake cream",
+      "items": [
+        {
+          "original_text": "450 g cheese (fromage)",
+          "name": "cheese",
+          "quantity": 450,
+          "unit": "g",
+          "notes": "French: fromage, with no type given; the creator's English list says cream cheese"
+        },
+        {
+          "original_text": "200 g heavy cream, 30% fat, very cold",
+          "name": "heavy cream",
+          "quantity": 200,
+          "unit": "g",
+          "notes": "30% fat; very cold; French: crème liquide entière à 30 % MG"
+        },
+        {
+          "original_text": "20 g powdered sugar",
+          "name": "powdered sugar",
+          "quantity": 20,
+          "unit": "g",
+          "notes": "French: sucre glace"
+        },
+        {
+          "original_text": "1 tsp vanilla extract",
+          "name": "vanilla extract",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": "French: 1 c. à café"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Salted caramel",
+      "items": [
+        "Melt the sugar over medium heat in a saucepan until you have an amber caramel. Add the butter, then the hot cream. Mix until the texture is smooth and even. Let cool completely."
+      ]
+    },
+    {
+      "phase": "Biscuit",
+      "items": [
+        "Finely blend the biscuits. Add the melted butter and mix until you have a wet-sand texture. Divide the mixture among the molds, pressing it firmly onto the bottom and all the sides. Refrigerate for 30 minutes."
+      ]
+    },
+    {
+      "phase": "Cheesecake cream",
+      "items": [
+        "Whisk the cheese with the vanilla and the sugar. Whip the very cold heavy cream to a firm whipped cream. Gently fold the whipped cream into the cheese mixture."
+      ]
+    }
+  ],
+  "notes": [
+    "Original French title: Cheesecake caramel beurre salé.",
+    "The written recipe is the caption on Celia On est Gourmands' Facebook reel. The caption is in French, followed by an English version.",
+    "This page is an English translation of the French caption. Units are unchanged. Where the creator's English list differs from the French, the French wording is followed and the difference is flagged.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1E2e26dNBe/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The written method ends after the filling is folded. It does not say how to fill the molds, when or how to use the cooled salted caramel, or how long to chill the assembled cheesecake. Those steps were not added from the video."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count or yield. The method uses \"the molds,\" with no size or number, and the crust is pressed onto the bottom and all the sides."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep, cook, or total times. The method says to let the caramel cool completely (no duration) and to refrigerate the crust for 30 minutes. Those details are in the steps; no overall time is listed."
+    },
+    {
+      "severity": "medium",
+      "text": "The French caramel lists 50 g beurre demi-sel (semi-salted butter). The creator's English list says 50 g unsalted butter. The French wording is used here."
+    },
+    {
+      "severity": "low",
+      "text": "The French filling lists 450 g de fromage (cheese), with no type. The creator's English list says cream cheese."
+    },
+    {
+      "severity": "low",
+      "text": "The caramel method says to add \"the hot cream,\" but the ingredient list and earlier steps do not say to heat the cream first."
+    },
+    {
+      "severity": "low",
+      "text": "The filling cream is crème liquide entière à 30 % MG (whole liquid cream, 30% fat). The creator's English list calls it heavy cream, 30% fat. US heavy cream is often about 36% fat; 30% fat may be closer to whipping cream."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/61589642145378/videos/cheesecake-caramel-beurre-sal%C3%A9-ingr%C3%A9dientscaramel-au-beurre-sal%C3%A9-120-g-de-sucre-/2299623627469111/"
+  },
+  "date_added": "2026-11-29"
+}

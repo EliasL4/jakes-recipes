@@ -1,6 +1,6 @@
 {
   "updated": "2026-11-29",
-  "count": 8,
+  "count": 9,
   "recipes": [
     {
       "id": "speculoos-cheesecake",
@@ -19,6 +19,24 @@
       "date_added": "2026-11-29",
       "url": "recipes/speculoos-cheesecake.html",
       "data": "data/recipes/speculoos-cheesecake.json"
+    },
+    {
+      "id": "salted-caramel-cheesecake",
+      "title": "Salted Caramel Cheesecake",
+      "summary": "Salted butter caramel is cooked to amber and cooled, while a speculoos or petit-beurre crust is pressed into molds and chilled. The filling is cheese whisked with vanilla and powdered sugar, then folded with stiff whipped cream.",
+      "tags": [
+        "dessert",
+        "cheesecake",
+        "caramel",
+        "no-bake",
+        "salted-caramel"
+      ],
+      "total_time": null,
+      "source_site": "Celia On est Gourmands",
+      "source_url": "https://www.facebook.com/61589642145378/videos/cheesecake-caramel-beurre-sal%C3%A9-ingr%C3%A9dientscaramel-au-beurre-sal%C3%A9-120-g-de-sucre-/2299623627469111/",
+      "date_added": "2026-11-29",
+      "url": "recipes/salted-caramel-cheesecake.html",
+      "data": "data/recipes/salted-caramel-cheesecake.json"
     },
     {
       "id": "no-bake-biscoff-cheesecake-bars",
