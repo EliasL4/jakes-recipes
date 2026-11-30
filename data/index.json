@@ -1,7 +1,25 @@
 {
-  "updated": "2026-11-27",
-  "count": 6,
+  "updated": "2026-11-29",
+  "count": 7,
   "recipes": [
+    {
+      "id": "no-bake-biscoff-cheesecake-bars",
+      "title": "No Bake Biscoff Cheesecake Bars",
+      "summary": "Crushed Biscoff cookies and butter form a frozen crust, then a Biscoff cream-cheese filling folded with whipped cream is spread on top and covered with a warmed Biscoff glaze. After a long chill, the bars are cut and finished with cookie crumbs around the edges.",
+      "tags": [
+        "dessert",
+        "cheesecake",
+        "no-bake",
+        "biscoff",
+        "bars"
+      ],
+      "total_time": null,
+      "source_site": "Amna Ahmed",
+      "source_url": "https://www.facebook.com/amnaahmadriaz/videos/no-bake-biscoff-cheesecake-barsingredientsthe-cookie-crust220-biscoff-lotus-cook/1428569139435621/",
+      "date_added": "2026-11-29",
+      "url": "recipes/no-bake-biscoff-cheesecake-bars.html",
+      "data": "data/recipes/no-bake-biscoff-cheesecake-bars.json"
+    },
     {
       "id": "broccoli-cheddar-soup",
       "title": "Homemade Broccoli Cheddar Soup",
