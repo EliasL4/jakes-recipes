@@ -1,7 +1,25 @@
 {
   "updated": "2026-11-29",
-  "count": 7,
+  "count": 8,
   "recipes": [
+    {
+      "id": "speculoos-cheesecake",
+      "title": "Speculoos Cheesecake",
+      "summary": "A no-bake Speculoos cheesecake with a sandy biscuit-and-butter base and a cream cheese filling lightened with whipped cream and a little Speculoos spread. After a long chill, it is finished with a smooth chocolate and coconut-oil topping.",
+      "tags": [
+        "dessert",
+        "cheesecake",
+        "no-bake",
+        "speculoos",
+        "chocolate"
+      ],
+      "total_time": null,
+      "source_site": "Celia On est Gourmands",
+      "source_url": "https://www.facebook.com/61589642145378/videos/sp%C3%A9culoos-cheesecakeingr%C3%A9dientspour-la-base180-g-de-biscuits-sp%C3%A9culoos-70-g-de-b/2113171752672878/",
+      "date_added": "2026-11-29",
+      "url": "recipes/speculoos-cheesecake.html",
+      "data": "data/recipes/speculoos-cheesecake.json"
+    },
     {
       "id": "no-bake-biscoff-cheesecake-bars",
       "title": "No Bake Biscoff Cheesecake Bars",

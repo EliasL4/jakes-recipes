@@ -1,0 +1,146 @@
+{
+  "id": "speculoos-cheesecake",
+  "title": "Speculoos Cheesecake",
+  "source_url": "https://www.facebook.com/61589642145378/videos/sp%C3%A9culoos-cheesecakeingr%C3%A9dientspour-la-base180-g-de-biscuits-sp%C3%A9culoos-70-g-de-b/2113171752672878/",
+  "source_name": "Celia On est Gourmands",
+  "source_site": "Celia On est Gourmands",
+  "source_author": "Celia On est Gourmands",
+  "summary": "A no-bake Speculoos cheesecake with a sandy biscuit-and-butter base and a cream cheese filling lightened with whipped cream and a little Speculoos spread. After a long chill, it is finished with a smooth chocolate and coconut-oil topping.",
+  "tags": [
+    "dessert",
+    "cheesecake",
+    "no-bake",
+    "speculoos",
+    "chocolate"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": null,
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Base",
+      "items": [
+        {
+          "original_text": "180 g Speculoos biscuits",
+          "name": "Speculoos biscuits",
+          "quantity": 180,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "70 g melted butter",
+          "name": "butter",
+          "quantity": 70,
+          "unit": "g",
+          "notes": "melted"
+        }
+      ]
+    },
+    {
+      "group": "Cream",
+      "items": [
+        {
+          "original_text": "600 g cream cheese",
+          "name": "cream cheese",
+          "quantity": 600,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "200 g cold heavy cream",
+          "name": "heavy cream",
+          "quantity": 200,
+          "unit": "g",
+          "notes": "cold"
+        },
+        {
+          "original_text": "60 g sugar",
+          "name": "sugar",
+          "quantity": 60,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp Speculoos spread",
+          "name": "Speculoos spread",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "Topping",
+      "items": [
+        {
+          "original_text": "70 g chocolate",
+          "name": "chocolate",
+          "quantity": 70,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "30 g deodorized coconut oil",
+          "name": "coconut oil",
+          "quantity": 30,
+          "unit": "g",
+          "notes": "deodorized"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "The base",
+      "items": [
+        "Blend the Speculoos biscuits to a fine powder. Add the melted butter and mix until the texture is sandy.",
+        "Spread the mixture in the bottom of a ring mold or a cheesecake pan. Pack it down with a spoon so the base is compact. Refrigerate while you prepare the cream."
+      ]
+    },
+    {
+      "phase": "The cream",
+      "items": [
+        "In a mixing bowl, whisk the cream cheese with the sugar and Speculoos spread until the mixture is smooth and even.",
+        "Whip the very cold heavy cream until firm, then gently fold it into the cream cheese mixture with a spatula.",
+        "Pour the cream over the Speculoos base and smooth the surface carefully. Refrigerate for at least 6 hours, ideally overnight, so the cheesecake sets fully."
+      ]
+    },
+    {
+      "phase": "The topping",
+      "items": [
+        "Melt the chocolate with the deodorized coconut oil in a bain-marie (double boiler) or in the microwave. Stir until the topping is smooth.",
+        "Let it cool slightly, then pour it over the well-chilled cheesecake. Spread it evenly and return the cheesecake to the refrigerator until the topping hardens."
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe is the caption on Celia On est Gourmands' Facebook reel. The caption is in French, followed by an English ingredient list.",
+    "The method on this page is a tight English rendering of the French Préparation in that caption. The English block lists ingredients only and does not include steps.",
+    "In the French ingredient list, cream cheese is fromage frais, heavy cream is crème liquide entière, and the topping is a glaçage of chocolate and deodorized coconut oil. The English names and amounts follow the creator's own English list.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1FXkqFBQx8/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count or yield. The method uses a ring mold or a cheesecake pan, with no size given."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep, cook, or total times. The method says to refrigerate the base while making the cream, to refrigerate the filled cheesecake for at least 6 hours (ideally overnight) so it sets, and to return it to the refrigerator until the topping hardens, with no time given for that last chill. Those details are in the steps; no overall time is listed."
+    },
+    {
+      "severity": "low",
+      "text": "The topping lists \"70 g chocolate\" with no type (for example dark or milk)."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/61589642145378/videos/sp%C3%A9culoos-cheesecakeingr%C3%A9dientspour-la-base180-g-de-biscuits-sp%C3%A9culoos-70-g-de-b/2113171752672878/"
+  },
+  "date_added": "2026-11-29"
+}
