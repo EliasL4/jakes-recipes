@@ -1,0 +1,185 @@
+{
+  "id": "chocolate-mousse-cake",
+  "title": "Chocolate Mousse Cake",
+  "source_url": "https://www.facebook.com/61589642145378/videos/gateau-mousse-au-chocolat-pour-le-biscuit-125-g-de-farine-20g-de-cacao-70g-de-su/1179510671078619/",
+  "source_name": "Celia On est Gourmands",
+  "source_site": "Celia On est Gourmands",
+  "source_author": "Celia On est Gourmands",
+  "summary": "A cocoa sponge is mixed from dry ingredients, egg, oil, milk, and hot coffee, then baked and cooled completely. The mousse starts as a crème anglaise cooked with egg yolks and milk, is mixed with dark chocolate, and is finished by folding in whipped cream.",
+  "tags": [
+    "dessert",
+    "cake",
+    "chocolate",
+    "mousse"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": null,
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "The biscuit",
+      "items": [
+        {
+          "original_text": "125 g flour",
+          "name": "flour",
+          "quantity": 125,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "20 g cocoa",
+          "name": "cocoa powder",
+          "quantity": 20,
+          "unit": "g",
+          "notes": "French: cacao"
+        },
+        {
+          "original_text": "70 g sugar",
+          "name": "sugar",
+          "quantity": 70,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "1 tsp baking powder",
+          "name": "baking powder",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": "French: 1 càc de levure chimique"
+        },
+        {
+          "original_text": "1 pinch of salt",
+          "name": "salt",
+          "quantity": 1,
+          "unit": "pinch",
+          "notes": null
+        },
+        {
+          "original_text": "60 ml oil",
+          "name": "oil",
+          "quantity": 60,
+          "unit": "ml",
+          "notes": null
+        },
+        {
+          "original_text": "1 egg",
+          "name": "egg",
+          "quantity": 1,
+          "unit": null,
+          "notes": null
+        },
+        {
+          "original_text": "120 g milk",
+          "name": "milk",
+          "quantity": 120,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "120 g hot coffee",
+          "name": "coffee",
+          "quantity": 120,
+          "unit": "g",
+          "notes": "hot"
+        }
+      ]
+    },
+    {
+      "group": "The mousse",
+      "items": [
+        {
+          "original_text": "130 g milk",
+          "name": "milk",
+          "quantity": 130,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "2 egg yolks",
+          "name": "egg yolk",
+          "quantity": 2,
+          "unit": null,
+          "notes": null
+        },
+        {
+          "original_text": "160 g dark chocolate",
+          "name": "dark chocolate",
+          "quantity": 160,
+          "unit": "g",
+          "notes": "French: chocolat noir"
+        },
+        {
+          "original_text": "250 g cold whole cream",
+          "name": "heavy cream",
+          "quantity": 250,
+          "unit": "g",
+          "notes": "cold; French: crème entière froide"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "The biscuit",
+      "items": [
+        "Mix the dry ingredients, add the egg, the oil and the milk, then the coffee. Bake about 15 minutes at 170°. Let cool completely."
+      ]
+    },
+    {
+      "phase": "The mousse",
+      "items": [
+        "In a saucepan, mix the egg yolks with the milk, transfer to low heat, and cook until the crème anglaise coats the spoon. Pour over the chocolate and mix. Whip the cold cream and fold it into the ganache."
+      ]
+    }
+  ],
+  "notes": [
+    "Original French title: Gateau mousse au chocolat.",
+    "The written recipe is the caption on Celia On est Gourmands' Facebook reel. The caption is in French only.",
+    "This page is an English translation of that French caption. Units and the oven setting of 170° are unchanged.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1GvAiQykn7/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The written method ends after the whipped cream is folded into the ganache. It does not say how to assemble the mousse and the biscuit, what pan or mold to use, or whether or how long to chill the cake. Those steps were not added from the video."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count, yield, or pan or mold size."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep, cook, or total times. The method says to bake the biscuit about 15 minutes at 170° and to let it cool completely. There is no time for cooking the crème anglaise or for chilling the finished cake. Those details are in the steps; no overall time is listed."
+    },
+    {
+      "severity": "medium",
+      "text": "The oven setting is written as 170°, with no Celsius or Fahrenheit. In a French recipe this usually means 170°C, but the source does not state the scale. It is left as 170°."
+    },
+    {
+      "severity": "low",
+      "text": "The biscuit lists 60 ml oil, with no type."
+    },
+    {
+      "severity": "low",
+      "text": "The biscuit lists 20 g cacao, translated here as cocoa powder, with no note on unsweetened or Dutch-process cocoa."
+    },
+    {
+      "severity": "low",
+      "text": "The mousse method says to pour the crème anglaise over the chocolate and mix; it does not say to chop or melt the chocolate first."
+    },
+    {
+      "severity": "low",
+      "text": "The mousse cream is crème entière froide (cold whole cream), with no fat percentage. US heavy cream is often about 36% fat; French crème entière is often about 30% fat."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/61589642145378/videos/gateau-mousse-au-chocolat-pour-le-biscuit-125-g-de-farine-20g-de-cacao-70g-de-su/1179510671078619/"
+  },
+  "date_added": "2026-12-03"
+}

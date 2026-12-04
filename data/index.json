@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-03",
-  "count": 10,
+  "count": 11,
   "recipes": [
     {
       "id": "petit-beurre-chocolate-cake",
@@ -19,6 +19,23 @@
       "date_added": "2026-12-03",
       "url": "recipes/petit-beurre-chocolate-cake.html",
       "data": "data/recipes/petit-beurre-chocolate-cake.json"
+    },
+    {
+      "id": "chocolate-mousse-cake",
+      "title": "Chocolate Mousse Cake",
+      "summary": "A cocoa sponge is mixed from dry ingredients, egg, oil, milk, and hot coffee, then baked and cooled completely. The mousse starts as a crème anglaise cooked with egg yolks and milk, is mixed with dark chocolate, and is finished by folding in whipped cream.",
+      "tags": [
+        "dessert",
+        "cake",
+        "chocolate",
+        "mousse"
+      ],
+      "total_time": null,
+      "source_site": "Celia On est Gourmands",
+      "source_url": "https://www.facebook.com/61589642145378/videos/gateau-mousse-au-chocolat-pour-le-biscuit-125-g-de-farine-20g-de-cacao-70g-de-su/1179510671078619/",
+      "date_added": "2026-12-03",
+      "url": "recipes/chocolate-mousse-cake.html",
+      "data": "data/recipes/chocolate-mousse-cake.json"
     },
     {
       "id": "speculoos-cheesecake",
