@@ -1,7 +1,25 @@
 {
-  "updated": "2026-11-29",
-  "count": 9,
+  "updated": "2026-12-03",
+  "count": 10,
   "recipes": [
+    {
+      "id": "petit-beurre-chocolate-cake",
+      "title": "Petit-Beurre Chocolate Cake",
+      "summary": "Petit-beurre biscuits and a cup of coffee are listed alongside a stovetop white-chocolate cream made with milk, egg yolks, and cornstarch. A chocolate ganache is poured over the cooled cake.",
+      "tags": [
+        "dessert",
+        "cake",
+        "chocolate",
+        "no-bake",
+        "petit-beurre"
+      ],
+      "total_time": null,
+      "source_site": "Celia On est Gourmands",
+      "source_url": "https://www.facebook.com/61589642145378/videos/gateau-petits-beurre-chocolat-environ-250g-de-biscuits-petits-beurre-une-tasse-d/1091169353338153/",
+      "date_added": "2026-12-03",
+      "url": "recipes/petit-beurre-chocolate-cake.html",
+      "data": "data/recipes/petit-beurre-chocolate-cake.json"
+    },
     {
       "id": "speculoos-cheesecake",
       "title": "Speculoos Cheesecake",

@@ -1,0 +1,202 @@
+{
+  "id": "petit-beurre-chocolate-cake",
+  "title": "Petit-Beurre Chocolate Cake",
+  "source_url": "https://www.facebook.com/61589642145378/videos/gateau-petits-beurre-chocolat-environ-250g-de-biscuits-petits-beurre-une-tasse-d/1091169353338153/",
+  "source_name": "Celia On est Gourmands",
+  "source_site": "Celia On est Gourmands",
+  "source_author": "Celia On est Gourmands",
+  "summary": "Petit-beurre biscuits and a cup of coffee are listed alongside a stovetop white-chocolate cream made with milk, egg yolks, and cornstarch. A chocolate ganache is poured over the cooled cake.",
+  "tags": [
+    "dessert",
+    "cake",
+    "chocolate",
+    "no-bake",
+    "petit-beurre"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": null,
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Biscuits and coffee",
+      "items": [
+        {
+          "original_text": "approximately 250 g petit-beurre biscuits",
+          "name": "petit-beurre biscuits",
+          "quantity": 250,
+          "unit": "g",
+          "notes": "approximately; French: biscuits petits beurre; the creator's English list says shortbread biscuits"
+        },
+        {
+          "original_text": "one cup of coffee",
+          "name": "coffee",
+          "quantity": 1,
+          "unit": "cup",
+          "notes": "French: une tasse de café; no volume given beyond tasse"
+        }
+      ]
+    },
+    {
+      "group": "Cream",
+      "items": [
+        {
+          "original_text": "500 ml whole milk",
+          "name": "whole milk",
+          "quantity": 500,
+          "unit": "ml",
+          "notes": null
+        },
+        {
+          "original_text": "1 tsp vanilla extract",
+          "name": "vanilla extract",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": "French: 1 càc"
+        },
+        {
+          "original_text": "4 egg yolks",
+          "name": "egg yolk",
+          "quantity": 4,
+          "unit": null,
+          "notes": null
+        },
+        {
+          "original_text": "40 g sugar",
+          "name": "sugar",
+          "quantity": 40,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "40 g cornstarch (Maïzena)",
+          "name": "cornstarch",
+          "quantity": 40,
+          "unit": "g",
+          "notes": "Maïzena"
+        },
+        {
+          "original_text": "100 g white chocolate",
+          "name": "white chocolate",
+          "quantity": 100,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "30 g butter",
+          "name": "butter",
+          "quantity": 30,
+          "unit": "g",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "Chocolate ganache",
+      "items": [
+        {
+          "original_text": "100 g chocolate",
+          "name": "chocolate",
+          "quantity": 100,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "100 ml whole liquid cream (preferably 30% fat)",
+          "name": "heavy cream",
+          "quantity": 100,
+          "unit": "ml",
+          "notes": "preferably 30% fat; French: crème liquide entière (30 % MG de préférence)"
+        },
+        {
+          "original_text": "10 g butter",
+          "name": "butter",
+          "quantity": 10,
+          "unit": "g",
+          "notes": null
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Blanch the yolks and the sugar",
+      "items": [
+        "In a mixing bowl, whisk the egg yolks with the sugar until the mixture is pale and frothy.",
+        "Add the cornstarch."
+      ]
+    },
+    {
+      "phase": "Cook the cream",
+      "items": [
+        "Place everything in a saucepan over medium heat and whisk without stopping until the cream thickens (about 2 minutes after the first boil)."
+      ]
+    },
+    {
+      "phase": "Incorporate the white chocolate",
+      "items": [
+        "Off the heat, add the chopped white chocolate. Mix until it is completely melted and the cream is smooth."
+      ]
+    },
+    {
+      "phase": "Chocolate ganache",
+      "items": [
+        "Chop the chocolate into small pieces. Heat the cream in a saucepan until it simmers. Pour the hot cream over the chopped chocolate. Let stand 1 to 2 minutes so the heat melts the chocolate. Mix gently with a spatula.",
+        "Pour over the cooled cake."
+      ]
+    }
+  ],
+  "notes": [
+    "Original French title: Gateau petits beurre chocolat.",
+    "The written recipe is the caption on Celia On est Gourmands' Facebook reel. The caption is in French, followed by a partial English version that ends with an ellipsis after the cream is cooked.",
+    "This page is an English translation of the French caption, which is the complete written recipe. Units are unchanged.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1GtKN4jsWp/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The written method never says how to use the petit-beurre biscuits or the coffee, how to assemble the cake, or how long to cool it before pouring the ganache. Those steps were not added from the video."
+    },
+    {
+      "severity": "medium",
+      "text": "The cream lists 30 g butter and the ganache lists 10 g butter, but neither amount of butter is mentioned in the method."
+    },
+    {
+      "severity": "medium",
+      "text": "The cream method says to \"place everything in a saucepan.\" Whole milk and vanilla extract are listed as ingredients but are not named in the steps, so it is unclear when or how they are added."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count, yield, or pan or mold size."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep, cook, or total times. The method says the cream thickens about 2 minutes after the first boil, the ganache stands 1 to 2 minutes, and the ganache is poured over the cooled cake, with no cooling time given. Those details are in the steps; no overall time is listed."
+    },
+    {
+      "severity": "low",
+      "text": "The ganache lists \"100 g chocolate\" with no type (for example dark or milk). The cream uses white chocolate."
+    },
+    {
+      "severity": "low",
+      "text": "The coffee is listed as \"une tasse de café\" (one cup of coffee), with no milliliter amount. A French tasse is not a precise volume, and it may not match a US cup. The unit is left as written."
+    },
+    {
+      "severity": "low",
+      "text": "The French lists biscuits petits beurre. The creator's English list calls them shortbread biscuits. Petit-beurre is used here."
+    },
+    {
+      "severity": "low",
+      "text": "The ganache cream is crème liquide entière, preferably 30% fat. US heavy cream is often about 36% fat; 30% fat may be closer to whipping cream."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/61589642145378/videos/gateau-petits-beurre-chocolat-environ-250g-de-biscuits-petits-beurre-une-tasse-d/1091169353338153/"
+  },
+  "date_added": "2026-12-03"
+}
