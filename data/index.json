@@ -1,7 +1,25 @@
 {
   "updated": "2026-12-03",
-  "count": 12,
+  "count": 13,
   "recipes": [
+    {
+      "id": "speculoos-cheesecake-brownie",
+      "title": "Speculoos Cheesecake Brownie",
+      "summary": "A dark-chocolate brownie batter is poured into a mold, topped with a room-temperature cream-cheese mixture, then baked and chilled. Before serving, the cake is iced with speculoos spread and left to stand at room temperature.",
+      "tags": [
+        "dessert",
+        "brownie",
+        "cheesecake",
+        "speculoos",
+        "chocolate"
+      ],
+      "total_time": null,
+      "source_site": "Celia On est Gourmands",
+      "source_url": "https://www.facebook.com/61589642145378/videos/brownie-cheesecake-au-sp%C3%A9culoos-pour-le-brownie-180g-de-chocolat-noir80g-de-beur/1745964890420969/",
+      "date_added": "2026-12-03",
+      "url": "recipes/speculoos-cheesecake-brownie.html",
+      "data": "data/recipes/speculoos-cheesecake-brownie.json"
+    },
     {
       "id": "petit-beurre-tart-chocolate-mousse",
       "title": "Petit-Beurre Tart and Chocolate Mousse",

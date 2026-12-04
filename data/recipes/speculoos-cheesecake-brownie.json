@@ -1,0 +1,176 @@
+{
+  "id": "speculoos-cheesecake-brownie",
+  "title": "Speculoos Cheesecake Brownie",
+  "source_url": "https://www.facebook.com/61589642145378/videos/brownie-cheesecake-au-sp%C3%A9culoos-pour-le-brownie-180g-de-chocolat-noir80g-de-beur/1745964890420969/",
+  "source_name": "Celia On est Gourmands",
+  "source_site": "Celia On est Gourmands",
+  "source_author": "Celia On est Gourmands",
+  "summary": "A dark-chocolate brownie batter is poured into a mold, topped with a room-temperature cream-cheese mixture, then baked and chilled. Before serving, the cake is iced with speculoos spread and left to stand at room temperature.",
+  "tags": [
+    "dessert",
+    "brownie",
+    "cheesecake",
+    "speculoos",
+    "chocolate"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": null,
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "The brownie",
+      "items": [
+        {
+          "original_text": "180g dark chocolate",
+          "name": "dark chocolate",
+          "quantity": 180,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "80g semi-salted butter",
+          "name": "semi-salted butter",
+          "quantity": 80,
+          "unit": "g",
+          "notes": "French: beurre demi-sel"
+        },
+        {
+          "original_text": "2 eggs",
+          "name": "egg",
+          "quantity": 2,
+          "unit": null,
+          "notes": null
+        },
+        {
+          "original_text": "40g sugar",
+          "name": "sugar",
+          "quantity": 40,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "80g flour",
+          "name": "flour",
+          "quantity": 80,
+          "unit": "g",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "The cheese cream",
+      "items": [
+        {
+          "original_text": "350g cream cheese at room temperature",
+          "name": "cream cheese",
+          "quantity": 350,
+          "unit": "g",
+          "notes": "at room temperature"
+        },
+        {
+          "original_text": "200g thick cream at room temperature",
+          "name": "thick cream",
+          "quantity": 200,
+          "unit": "g",
+          "notes": "at room temperature; French: crème épaisse"
+        },
+        {
+          "original_text": "2 eggs",
+          "name": "egg",
+          "quantity": 2,
+          "unit": null,
+          "notes": null
+        },
+        {
+          "original_text": "1 vanilla pod",
+          "name": "vanilla pod",
+          "quantity": 1,
+          "unit": null,
+          "notes": "French: 1 gousse de vanille"
+        },
+        {
+          "original_text": "50g sugar",
+          "name": "sugar",
+          "quantity": 50,
+          "unit": "g",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "To finish",
+      "items": [
+        {
+          "original_text": "speculoos spread",
+          "name": "speculoos spread",
+          "quantity": null,
+          "unit": null,
+          "notes": "for icing; amount not specified; listed only in the method"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "The brownie",
+      "items": [
+        "Melt the chocolate and butter, whisk the sugar with the eggs, then add the melted chocolate and butter. Add the flour and mix. Pour into your mold and set aside."
+      ]
+    },
+    {
+      "phase": "The cheese cream",
+      "items": [
+        "Mix all the ingredients until you get a homogeneous mixture. Pour over the brownie batter."
+      ]
+    },
+    {
+      "phase": "Bake and finish",
+      "items": [
+        "Bake at 150° for 45 to 50 minutes.",
+        "Transfer to the refrigerator for at least 4 hours. Ice the cake with speculoos spread. Leave at least 1 hour at room temperature before tasting."
+      ]
+    }
+  ],
+  "notes": [
+    "Original French title: Brownie cheesecake au spéculoos.",
+    "The written recipe is the caption on Celia On est Gourmands' Facebook reel. The caption is in French, followed by a complete English version from the creator.",
+    "The ingredients and method on this page follow the creator's English. Units and the oven setting of 150° are unchanged.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1FSCeZSc49/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count, yield, or mold size. The method says to pour the brownie batter into \"your mold.\""
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep, cook, or total times. The method says to bake 45 to 50 minutes at 150°, refrigerate at least 4 hours, and leave at least 1 hour at room temperature before tasting. Those details are in the steps; no overall time is listed."
+    },
+    {
+      "severity": "medium",
+      "text": "The oven setting is written as 150°, with no Celsius or Fahrenheit. In a French recipe this usually means 150°C, but the source does not state the scale. It is left as 150°."
+    },
+    {
+      "severity": "medium",
+      "text": "The method says to ice the cake with speculoos spread, but speculoos spread is not in the ingredient list and no amount is given."
+    },
+    {
+      "severity": "low",
+      "text": "The cheese cream lists 200 g \"thick cream\" (French: crème épaisse) at room temperature, with no fat percentage. In French baking, crème épaisse often means thick cultured cream such as crème fraîche, not liquid heavy cream."
+    },
+    {
+      "severity": "low",
+      "text": "The cheese cream lists 1 vanilla pod. The method says to mix all the ingredients until homogeneous, but does not say to scrape the seeds from the pod."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/61589642145378/videos/brownie-cheesecake-au-sp%C3%A9culoos-pour-le-brownie-180g-de-chocolat-noir80g-de-beur/1745964890420969/"
+  },
+  "date_added": "2026-12-03"
+}
