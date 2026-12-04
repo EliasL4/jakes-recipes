@@ -1,0 +1,131 @@
+{
+  "id": "petit-beurre-tart-chocolate-mousse",
+  "title": "Petit-Beurre Tart and Chocolate Mousse",
+  "source_url": "https://www.facebook.com/61589642145378/videos/tarte-petit-beurre-et-mousse-au-chocolat-sans-%C5%93ufsla-base200-g-de-biscuits-petit/1095869949857683/",
+  "source_name": "Celia On est Gourmands",
+  "source_site": "Celia On est Gourmands",
+  "source_author": "Celia On est Gourmands",
+  "summary": "A crushed petit-beurre and melted-butter crust is pressed into a tart pan and chilled. The egg-free mousse is a slightly cooled chocolate ganache folded with soft whipped cream, then poured over the base and refrigerated overnight.",
+  "tags": [
+    "dessert",
+    "tart",
+    "chocolate",
+    "mousse",
+    "no-bake",
+    "petit-beurre"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": null,
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "The Base",
+      "items": [
+        {
+          "original_text": "200 g Petit-Beurre biscuits",
+          "name": "Petit-Beurre biscuits",
+          "quantity": 200,
+          "unit": "g",
+          "notes": "French: biscuits Petit-Beurre"
+        },
+        {
+          "original_text": "80 g melted butter",
+          "name": "butter",
+          "quantity": 80,
+          "unit": "g",
+          "notes": "melted; French: beurre fondu"
+        }
+      ]
+    },
+    {
+      "group": "Chocolate Mousse",
+      "items": [
+        {
+          "original_text": "200 g chocolate",
+          "name": "chocolate",
+          "quantity": 200,
+          "unit": "g",
+          "notes": "French: chocolat"
+        },
+        {
+          "original_text": "100 g heavy cream",
+          "name": "heavy cream",
+          "quantity": 100,
+          "unit": "g",
+          "notes": "heated for the ganache; French: crème liquide entière"
+        },
+        {
+          "original_text": "300 g cold heavy cream",
+          "name": "heavy cream",
+          "quantity": 300,
+          "unit": "g",
+          "notes": "cold; whipped to soft peaks; French: crème liquide entière bien froide"
+        },
+        {
+          "original_text": "1 pinch of fleur de sel",
+          "name": "fleur de sel",
+          "quantity": 1,
+          "unit": "pinch",
+          "notes": "French: 1 pincée de fleur de sel"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "The Base",
+      "items": [
+        "Crush the Petit-Beurre biscuits, add the melted butter, and mix.",
+        "Press the mixture into the bottom and sides of the tart pan. Refrigerate."
+      ]
+    },
+    {
+      "phase": "Chocolate Mousse",
+      "items": [
+        "Heat the 100 g of cream, then pour it over the chopped chocolate. Mix until you have a smooth ganache. Let it cool slightly.",
+        "Whip the 300 g of cold cream until soft peaks form.",
+        "Gently fold the whipped cream into the slightly cooled ganache, in several additions.",
+        "Pour the mousse over the tart base and smooth it out.",
+        "Refrigerate for at least 6 hours, ideally overnight."
+      ]
+    }
+  ],
+  "notes": [
+    "Original French title: Tarte petit beurre et mousse au chocolat sans œufs.",
+    "The written recipe is the caption on Celia On est Gourmands' Facebook reel. The caption is in French, followed by a complete English version from the creator.",
+    "The ingredients and method on this page follow the creator's English. Units are unchanged. In the French list, heavy cream is crème liquide entière, and the 300 g portion is crème liquide entière bien froide (very cold).",
+    "Facebook reel (share link): https://www.facebook.com/share/r/18qMvqu5bW/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "Fleur de sel is listed with the mousse ingredients, but neither the French nor the English method says when or how to add it. It is left as a listed ingredient."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count, yield, or tart pan size."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep, cook, or total times. The method says to refrigerate the base, with no time given, and to refrigerate the finished tart for at least 6 hours, ideally overnight. Those details are in the steps; no overall time is listed."
+    },
+    {
+      "severity": "low",
+      "text": "The mousse lists \"200 g chocolate\" with no type (for example dark or milk)."
+    },
+    {
+      "severity": "low",
+      "text": "The cream is crème liquide entière, with no fat percentage. US heavy cream is often about 36% fat; French crème entière is often about 30% fat."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/61589642145378/videos/tarte-petit-beurre-et-mousse-au-chocolat-sans-%C5%93ufsla-base200-g-de-biscuits-petit/1095869949857683/"
+  },
+  "date_added": "2026-12-03"
+}

@@ -1,7 +1,26 @@
 {
   "updated": "2026-12-03",
-  "count": 11,
+  "count": 12,
   "recipes": [
+    {
+      "id": "petit-beurre-tart-chocolate-mousse",
+      "title": "Petit-Beurre Tart and Chocolate Mousse",
+      "summary": "A crushed petit-beurre and melted-butter crust is pressed into a tart pan and chilled. The egg-free mousse is a slightly cooled chocolate ganache folded with soft whipped cream, then poured over the base and refrigerated overnight.",
+      "tags": [
+        "dessert",
+        "tart",
+        "chocolate",
+        "mousse",
+        "no-bake",
+        "petit-beurre"
+      ],
+      "total_time": null,
+      "source_site": "Celia On est Gourmands",
+      "source_url": "https://www.facebook.com/61589642145378/videos/tarte-petit-beurre-et-mousse-au-chocolat-sans-%C5%93ufsla-base200-g-de-biscuits-petit/1095869949857683/",
+      "date_added": "2026-12-03",
+      "url": "recipes/petit-beurre-tart-chocolate-mousse.html",
+      "data": "data/recipes/petit-beurre-tart-chocolate-mousse.json"
+    },
     {
       "id": "petit-beurre-chocolate-cake",
       "title": "Petit-Beurre Chocolate Cake",
