@@ -1,0 +1,219 @@
+{
+  "id": "eggless-chocolate-mousse-cake",
+  "title": "Eggless Chocolate Mousse Cake",
+  "source_url": "https://www.facebook.com/61564091261845/videos/recipe-of-simplest-eggless-chocolate-mousse-cakemousse-recipe-ingredients-400-g-/1063225130052327/",
+  "source_name": "Hae Amigo (Veera)",
+  "source_site": "Hae Amigo",
+  "source_author": "Veera",
+  "summary": "A small-batch eggless cocoa sponge is baked at 175°C, while a 55% dark-chocolate mousse is folded with whipped cream and finished with a glossy chocolate ganache. The caption gives the three components separately.",
+  "tags": [
+    "dessert",
+    "cake",
+    "chocolate",
+    "mousse",
+    "eggless"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": null,
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Mousse",
+      "items": [
+        {
+          "original_text": "400 g dark chocolate (55%), finely chopped",
+          "name": "dark chocolate",
+          "quantity": 400,
+          "unit": "g",
+          "notes": "55%; finely chopped"
+        },
+        {
+          "original_text": "200 g Amul whipping cream (red pack)",
+          "name": "Amul whipping cream",
+          "quantity": 200,
+          "unit": "g",
+          "notes": "red pack"
+        },
+        {
+          "original_text": "250 g whipping cream (35% fat), chilled",
+          "name": "whipping cream",
+          "quantity": 250,
+          "unit": "g",
+          "notes": "35% fat; chilled"
+        },
+        {
+          "original_text": "50 g sugar",
+          "name": "sugar",
+          "quantity": 50,
+          "unit": "g",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "Chocolate ganache",
+      "items": [
+        {
+          "original_text": "200 g dark chocolate, finely chopped",
+          "name": "dark chocolate",
+          "quantity": 200,
+          "unit": "g",
+          "notes": "finely chopped"
+        },
+        {
+          "original_text": "200 g fresh cream",
+          "name": "fresh cream",
+          "quantity": 200,
+          "unit": "g",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "Eggless chocolate sponge (small batch)",
+      "items": [
+        {
+          "original_text": "40 g yogurt",
+          "name": "yogurt",
+          "quantity": 40,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "60 g cold pressed sunflower oil",
+          "name": "sunflower oil",
+          "quantity": 60,
+          "unit": "g",
+          "notes": "cold pressed"
+        },
+        {
+          "original_text": "70 g non-refined organic sugar",
+          "name": "non-refined organic sugar",
+          "quantity": 70,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "60 g milk",
+          "name": "milk",
+          "quantity": 60,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 tsp lemon juice",
+          "name": "lemon juice",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "88 g all-purpose flour",
+          "name": "all-purpose flour",
+          "quantity": 88,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "20 g cocoa powder",
+          "name": "cocoa powder",
+          "quantity": 20,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 tsp baking powder",
+          "name": "baking powder",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/4 tsp baking soda",
+          "name": "baking soda",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "a pinch of salt",
+          "name": "salt",
+          "quantity": 1,
+          "unit": "pinch",
+          "notes": null
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Mousse",
+      "items": [
+        "Heat the Amul whipping cream with the sugar until just hot.",
+        "Melt the chopped chocolate using a double boiler and pour the hot cream over the melted chocolate. Let it sit for 1 minute. Stir until smooth.",
+        "Cool the chocolate mixture to room temperature.",
+        "Whip the chilled 35% whipping cream to medium peaks.",
+        "Fold the whipped cream into the cooled chocolate mixture in 2–3 batches until smooth."
+      ]
+    },
+    {
+      "phase": "Chocolate ganache",
+      "items": [
+        "Heat the cream until just hot, but do not let it boil. Pour the hot cream over the chopped chocolate and let it sit for 1 minute. Stir gently from the center until the mixture is smooth and glossy. Let the ganache cool to the desired consistency before using."
+      ]
+    },
+    {
+      "phase": "Eggless chocolate sponge",
+      "items": [
+        "Sieve the flour, baking powder, baking soda, and salt together.",
+        "In another bowl, mix the yogurt, oil, sugar, and vanilla well.",
+        "Add the dry ingredients to the wet mixture. Make buttermilk by adding the lemon juice into the warm milk, then add it to the batter.",
+        "Pour into a greased tin and bake at 175°C for 30–35 minutes."
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe is the caption on Hae Amigo's Facebook reel, titled Recipe of Simplest Eggless Chocolate Mousse Cake and signed Veera.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1DBueNBRj8/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The caption gives separate methods for the mousse, the ganache, and the sponge, but it never says how to assemble the cake or whether or how long to chill it. Those steps were not added from the video."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count, yield, or tin size. The sponge method says to pour the batter into \"a greased tin.\""
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep, cook, or total times. The sponge bakes at 175°C for 30–35 minutes. The mousse and ganache each sit for 1 minute after the hot cream is added; the chocolate mixture is cooled to room temperature, and the ganache is cooled to the \"desired consistency,\" with no times given for those waits. Those details are in the steps; no overall time is listed."
+    },
+    {
+      "severity": "medium",
+      "text": "The sponge method says to mix the yogurt, oil, sugar, and vanilla, but vanilla is not in the ingredient list and no amount is given."
+    },
+    {
+      "severity": "low",
+      "text": "Cocoa powder is listed in the sponge ingredients, but the sieving step names only flour, baking powder, baking soda, and salt."
+    },
+    {
+      "severity": "low",
+      "text": "The sponge method says to add lemon juice into \"warm milk,\" but the ingredient list is only \"60 g milk,\" with no temperature."
+    },
+    {
+      "severity": "low",
+      "text": "The ganache lists \"200 g dark chocolate\" with no cacao percentage. The mousse chocolate is specified as 55%."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/61564091261845/videos/recipe-of-simplest-eggless-chocolate-mousse-cakemousse-recipe-ingredients-400-g-/1063225130052327/"
+  },
+  "date_added": "2026-12-04"
+}

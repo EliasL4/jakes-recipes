@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-03",
-  "count": 13,
+  "updated": "2026-12-04",
+  "count": 14,
   "recipes": [
+    {
+      "id": "eggless-chocolate-mousse-cake",
+      "title": "Eggless Chocolate Mousse Cake",
+      "summary": "A small-batch eggless cocoa sponge is baked at 175°C, while a 55% dark-chocolate mousse is folded with whipped cream and finished with a glossy chocolate ganache. The caption gives the three components separately.",
+      "tags": [
+        "dessert",
+        "cake",
+        "chocolate",
+        "mousse",
+        "eggless"
+      ],
+      "total_time": null,
+      "source_site": "Hae Amigo",
+      "source_url": "https://www.facebook.com/61564091261845/videos/recipe-of-simplest-eggless-chocolate-mousse-cakemousse-recipe-ingredients-400-g-/1063225130052327/",
+      "date_added": "2026-12-04",
+      "url": "recipes/eggless-chocolate-mousse-cake.html",
+      "data": "data/recipes/eggless-chocolate-mousse-cake.json"
+    },
     {
       "id": "speculoos-cheesecake-brownie",
       "title": "Speculoos Cheesecake Brownie",
