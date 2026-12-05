@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-04",
-  "count": 14,
+  "updated": "2026-12-05",
+  "count": 15,
   "recipes": [
+    {
+      "id": "tiramisu-fudge-brownies",
+      "title": "Tiramisu Fudge Brownies",
+      "summary": "Dutch-process cocoa, Nescafé, and chocolate chips make a fudgy brownie baked at 175°C in a 9x9-inch pan. After a full cool, a mascarpone topping is whipped to stiff peaks, spread on, chilled, and dusted with cocoa.",
+      "tags": [
+        "dessert",
+        "brownie",
+        "tiramisu",
+        "chocolate",
+        "mascarpone"
+      ],
+      "total_time": null,
+      "source_site": "Amna Ahmed",
+      "source_url": "https://www.facebook.com/amnaahmadriaz/videos/tiramisu-fudge-brownies-ingredients170-g-unsalted-butter65-g-unsweetened-dutch-p/2076403146389381/",
+      "date_added": "2026-12-05",
+      "url": "recipes/tiramisu-fudge-brownies.html",
+      "data": "data/recipes/tiramisu-fudge-brownies.json"
+    },
     {
       "id": "eggless-chocolate-mousse-cake",
       "title": "Eggless Chocolate Mousse Cake",

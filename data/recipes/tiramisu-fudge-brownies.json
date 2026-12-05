@@ -1,0 +1,208 @@
+{
+  "id": "tiramisu-fudge-brownies",
+  "title": "Tiramisu Fudge Brownies",
+  "source_url": "https://www.facebook.com/amnaahmadriaz/videos/tiramisu-fudge-brownies-ingredients170-g-unsalted-butter65-g-unsweetened-dutch-p/2076403146389381/",
+  "source_name": "Amna Ahmed",
+  "source_site": "Amna Ahmed",
+  "source_author": "Amna Ahmed",
+  "summary": "Dutch-process cocoa, Nescafé, and chocolate chips make a fudgy brownie baked at 175°C in a 9x9-inch pan. After a full cool, a mascarpone topping is whipped to stiff peaks, spread on, chilled, and dusted with cocoa.",
+  "tags": [
+    "dessert",
+    "brownie",
+    "tiramisu",
+    "chocolate",
+    "mascarpone"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": null,
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Brownies",
+      "items": [
+        {
+          "original_text": "170 g unsalted butter",
+          "name": "unsalted butter",
+          "quantity": 170,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "65 g unsweetened Dutch-process cocoa powder",
+          "name": "unsweetened Dutch-process cocoa powder",
+          "quantity": 65,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp Nescafé Classic, dissolved in 1 tbsp hot water",
+          "name": "Nescafé Classic",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": "dissolved in 1 tbsp hot water"
+        },
+        {
+          "original_text": "150 g semi-sweet chocolate chips",
+          "name": "semi-sweet chocolate chips",
+          "quantity": 150,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "3 large eggs, room temperature",
+          "name": "egg",
+          "quantity": 3,
+          "unit": null,
+          "notes": "large; room temperature"
+        },
+        {
+          "original_text": "250 g granulated sugar",
+          "name": "granulated sugar",
+          "quantity": 250,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "100 g light brown sugar, packed",
+          "name": "light brown sugar",
+          "quantity": 100,
+          "unit": "g",
+          "notes": "packed"
+        },
+        {
+          "original_text": "1½ tsp pure vanilla extract",
+          "name": "pure vanilla extract",
+          "quantity": 1.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "100 g all-purpose flour",
+          "name": "all-purpose flour",
+          "quantity": 100,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "¾ tsp fine sea salt",
+          "name": "fine sea salt",
+          "quantity": 0.75,
+          "unit": "tsp",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "Topping",
+      "items": [
+        {
+          "original_text": "225 g mascarpone cheese",
+          "name": "mascarpone cheese",
+          "quantity": 225,
+          "unit": "g",
+          "notes": null
+        },
+        {
+          "original_text": "160 ml cold whipping cream",
+          "name": "whipping cream",
+          "quantity": 160,
+          "unit": "ml",
+          "notes": "cold"
+        },
+        {
+          "original_text": "55 g powdered sugar, sifted",
+          "name": "powdered sugar",
+          "quantity": 55,
+          "unit": "g",
+          "notes": "sifted"
+        },
+        {
+          "original_text": "1 tsp pure vanilla extract",
+          "name": "pure vanilla extract",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "pinch of fine sea salt",
+          "name": "fine sea salt",
+          "quantity": 1,
+          "unit": "pinch",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "Finish",
+      "items": [
+        {
+          "original_text": "2 tbsp unsweetened cocoa powder, for dusting",
+          "name": "unsweetened cocoa powder",
+          "quantity": 2,
+          "unit": "tbsp",
+          "notes": "for dusting"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Prepare the pan and coffee",
+      "items": [
+        "Preheat the oven to 175°C (350°F) and line a 9x9-inch pan with parchment paper. Dissolve the Nescafé in the hot water."
+      ]
+    },
+    {
+      "phase": "Melt and bloom",
+      "items": [
+        "Melt the butter, then whisk in the cocoa powder, Nescafé paste, and chocolate chips until smooth. Cool for 5–7 minutes.",
+        "Beat the eggs, granulated sugar, brown sugar, and vanilla for 2–3 minutes until pale and thick. Gently fold in the warm chocolate mixture, followed by the sifted flour and salt, just until combined."
+      ]
+    },
+    {
+      "phase": "Bake and cool",
+      "items": [
+        "Bake 30–35 minutes, until fudgy crumbs cling to a toothpick. Cool completely (1–1.5 hours)."
+      ]
+    },
+    {
+      "phase": "Make the topping and finish",
+      "items": [
+        "Beat the mascarpone, powdered sugar, vanilla, and salt until smooth. Slowly drizzle in the whipping cream on low, then whip on medium-high for 1–2 minutes to stiff peaks.",
+        "Spread evenly over the cooled brownies, chill 2+ hours, dust with cocoa powder, and slice with a warm, wiped blade."
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe with quantities is the caption on Amna Ahmed's Facebook reel.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1CbKXRyphS/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count or yield. The method uses a lined 9x9-inch pan."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep, cook, or total times. The method includes cooling the chocolate mixture 5–7 minutes, beating the eggs and sugars 2–3 minutes, baking 30–35 minutes, cooling the brownies completely (1–1.5 hours), whipping the topping 1–2 minutes, and chilling 2+ hours. Those details are in the steps; no overall time is listed."
+    },
+    {
+      "severity": "low",
+      "text": "The method says to fold in sifted flour, but the ingredient list does not say to sift the flour. The powdered sugar is listed as sifted."
+    },
+    {
+      "severity": "low",
+      "text": "The brownie uses unsweetened Dutch-process cocoa powder, while the finish lists unsweetened cocoa powder, with no Dutch-process note."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/amnaahmadriaz/videos/tiramisu-fudge-brownies-ingredients170-g-unsalted-butter65-g-unsweetened-dutch-p/2076403146389381/"
+  },
+  "date_added": "2026-12-05"
+}
