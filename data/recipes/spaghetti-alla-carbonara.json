@@ -1,0 +1,155 @@
+{
+  "id": "spaghetti-alla-carbonara",
+  "title": "Spaghetti alla Carbonara",
+  "source_url": "https://www.savoringitaly.com/spaghetti-alla-carbonara/",
+  "source_name": "Savoring Italy (Lora Ann)",
+  "source_site": "Savoring Italy",
+  "source_author": "Lora Ann",
+  "summary": "Al dente spaghetti is tossed with crisp guanciale or pancetta, then coated with beaten egg yolks, Pecorino Romano, and starchy pasta water until the sauce is glossy and creamy. The recipe uses no cream in the sauce, and the skillet is set aside before the eggs go in.",
+  "tags": [
+    "pasta",
+    "italian",
+    "dinner",
+    "carbonara",
+    "pork"
+  ],
+  "servings": "6",
+  "yield": "6 servings",
+  "times": {
+    "prep": "5 minutes",
+    "cook": "10 minutes",
+    "total": "15 minutes"
+  },
+  "ingredient_groups": [
+    {
+      "group": "Carbonara",
+      "items": [
+        {
+          "original_text": "3 Tablespoon extra-virgin olive oil",
+          "name": "extra-virgin olive oil",
+          "quantity": 3,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "6 ounces thickly sliced guanciale or pancetta, cut into 1/4-inch pieces",
+          "name": "guanciale or pancetta",
+          "quantity": 6,
+          "unit": "oz",
+          "notes": "thickly sliced; cut into 1/4-inch pieces"
+        },
+        {
+          "original_text": "2 tablespoons coarse salt or kosher salt, for the pasta water",
+          "name": "coarse salt or kosher salt",
+          "quantity": 2,
+          "unit": "tbsp",
+          "notes": "for the pasta water"
+        },
+        {
+          "original_text": "1 pound spaghetti",
+          "name": "spaghetti",
+          "quantity": 1,
+          "unit": "lb",
+          "notes": null
+        },
+        {
+          "original_text": "5 large egg yolks, well beaten",
+          "name": "egg yolk",
+          "quantity": 5,
+          "unit": null,
+          "notes": "large; well beaten"
+        },
+        {
+          "original_text": "4 Tablespoons milk, optional",
+          "name": "milk",
+          "quantity": 4,
+          "unit": "tbsp",
+          "notes": "optional"
+        },
+        {
+          "original_text": "¾ cup grated Pecorino Romano (or Parmigiano-Reggiano)",
+          "name": "Pecorino Romano",
+          "quantity": 0.75,
+          "unit": "cup",
+          "notes": "grated; or Parmigiano-Reggiano"
+        },
+        {
+          "original_text": "½ cup boiling pasta water (½ cup or more reserved from the cooked pasta)",
+          "name": "pasta water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "notes": "boiling; 1/2 cup or more reserved from the cooked pasta"
+        },
+        {
+          "original_text": "Freshly ground black pepper, to taste",
+          "name": "black pepper",
+          "quantity": null,
+          "unit": null,
+          "notes": "freshly ground; to taste"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Cook the pasta and guanciale",
+      "items": [
+        "Boil water in a large pot and add the salt. When the water comes to a boil, add the spaghetti. Stir frequently and cook until it is al dente.",
+        "While the pasta is cooking, cook the guanciale (or pancetta). Drain, reserving the 1/2 cup of pasta water.",
+        "Heat the olive oil in a large skillet over medium heat until it ripples. Add the guanciale (or pancetta) and cook, stirring often, until crisp. Set the pan aside."
+      ]
+    },
+    {
+      "phase": "Make the egg mixture",
+      "items": [
+        "While the guanciale (or pancetta) is cooking, prep the egg yolks. Beat the eggs with the cheese and set aside.",
+        "Add some freshly ground pepper to taste and stir until thoroughly mixed."
+      ]
+    },
+    {
+      "phase": "Toss and serve",
+      "items": [
+        "When the pasta is al dente, drain it (do not drain all of the pasta water out; keep the pasta a little wet). Add the pasta to the pan with the pancetta, then toss it together using tongs or a wooden spoon.",
+        "Pour in the egg mixture and use tongs or a wooden spoon to combine. Start pouring in the reserved starchy pasta water. Start with 1/2 cup and stir to loosen the pasta and make a creamy sauce. Add a bit more if it isn't loose and creamy enough. When it glistens and is silky smooth, it's ready.",
+        "Sprinkle generously with pepper and serve at once. If you want more cheese, sprinkle some more on."
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe is the recipe card on Savoring Italy, by Lora Ann. The page headline is \"Authentic Italian Spaghetti Carbonara With Guanciale (15 MINUTES!!).\" The recipe card is titled \"Original Spaghetti Carbonara (No Cream!) – Just 5 Ingredients.\"",
+    "Trim the guanciale or pancetta: peel off any plastic on the outside and trim off the toughest layer before chopping. Pre-packaged chopped pancetta may not need this.",
+    "Take the skillet off the heat: before combining the pasta with the egg sauce, let the skillet cool down a bit. Turn off the heat as soon as you cook the guanciale (or pancetta), or the egg yolks will scramble.",
+    "Do not salt the sauce; the cured meat and the cheese are already salty. Do salt the pasta water.",
+    "Long pasta is ideal, but the source says short pasta is fine if that is what you have.",
+    "You can ladle some of the pasta water into a measuring cup to use for the sauce.",
+    "Equipment listed on the source: a large pot and a large skillet."
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The recipe card is titled \"Just 5 Ingredients\" and \"No Cream,\" but the list has extra-virgin olive oil, guanciale or pancetta, salt, spaghetti, egg yolks, optional milk, Pecorino Romano (or Parmigiano-Reggiano), pasta water, and black pepper. The optional 4 tablespoons of milk are never mentioned in the steps."
+    },
+    {
+      "severity": "medium",
+      "text": "Step 2 says, \"While the pasta is cooking, cook the guanciale (or pancetta). Drain, reserving the 1/2 cup of pasta water.\" The drain-and-reserve instruction appears before the actual guanciale cooking in the next step, and seems to refer to the pasta. A later step also says to drain the pasta while keeping it a little wet."
+    },
+    {
+      "severity": "low",
+      "text": "The method says to prep the egg yolks, then \"Beat the eggs with the cheese.\" The ingredient is 5 large egg yolks, well beaten."
+    },
+    {
+      "severity": "low",
+      "text": "The recipe notes (not the numbered steps) say to take the skillet off the heat and let it cool a bit before adding the egg mixture, or the yolks will scramble. The numbered steps only say to set the pan aside after cooking the guanciale."
+    },
+    {
+      "severity": "low",
+      "text": "One step in the source says to toss the pasta with \"a thong or a wooden spoon.\" The next step says \"tongs or a wooden spoon.\" Tongs is used here."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.savoringitaly.com/spaghetti-alla-carbonara/"
+  },
+  "date_added": "2026-12-06"
+}

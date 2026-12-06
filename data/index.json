@@ -1,7 +1,25 @@
 {
   "updated": "2026-12-06",
-  "count": 16,
+  "count": 17,
   "recipes": [
+    {
+      "id": "spaghetti-alla-carbonara",
+      "title": "Spaghetti alla Carbonara",
+      "summary": "Al dente spaghetti is tossed with crisp guanciale or pancetta, then coated with beaten egg yolks, Pecorino Romano, and starchy pasta water until the sauce is glossy and creamy. The recipe uses no cream in the sauce, and the skillet is set aside before the eggs go in.",
+      "tags": [
+        "pasta",
+        "italian",
+        "dinner",
+        "carbonara",
+        "pork"
+      ],
+      "total_time": "15 minutes",
+      "source_site": "Savoring Italy",
+      "source_url": "https://www.savoringitaly.com/spaghetti-alla-carbonara/",
+      "date_added": "2026-12-06",
+      "url": "recipes/spaghetti-alla-carbonara.html",
+      "data": "data/recipes/spaghetti-alla-carbonara.json"
+    },
     {
       "id": "moist-chocolate-cake",
       "title": "Moist Chocolate Cake",
