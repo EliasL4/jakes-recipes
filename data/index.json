@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-05",
-  "count": 15,
+  "updated": "2026-12-06",
+  "count": 16,
   "recipes": [
+    {
+      "id": "moist-chocolate-cake",
+      "title": "Moist Chocolate Cake",
+      "summary": "A Dutch-process cocoa sponge is baked in a 9-inch pan, soaked with a warm chocolate cream, then filled with a whipped cream layer and finished with a soft milk-and-dark-chocolate ganache. Two cream fillings are given; the cream cheese and mascarpone version is the one the creator prefers.",
+      "tags": [
+        "dessert",
+        "cake",
+        "chocolate",
+        "ganache",
+        "mascarpone"
+      ],
+      "total_time": null,
+      "source_site": "Leilart dessert",
+      "source_url": "https://www.facebook.com/61563908068533/videos/moist-chocolate-cake-9-inch-23-cm-panrich-chocolate-sponge-chocolate-soak-creamy/1760700138297363/",
+      "date_added": "2026-12-06",
+      "url": "recipes/moist-chocolate-cake.html",
+      "data": "data/recipes/moist-chocolate-cake.json"
+    },
     {
       "id": "tiramisu-fudge-brownies",
       "title": "Tiramisu Fudge Brownies",
