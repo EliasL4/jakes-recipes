@@ -1,0 +1,228 @@
+{
+  "id": "rich-no-bake-chocolate-cheesecake",
+  "title": "Rich No-Bake Chocolate Cheesecake",
+  "source_url": "https://www.facebook.com/RecipesHurry/videos/rich-no-bake-chocolate-cheesecakean-oreo-cookie-crust-creamy-dark-chocolate-fill/2150332859690844/",
+  "source_name": "Recipes Hurry",
+  "source_site": "Recipes Hurry",
+  "source_author": "Recipes Hurry",
+  "summary": "A no-bake cheesecake with an Oreo crust, a dark-chocolate cream-cheese filling lightened with whipped cream, and a ganache topping. After a long chill, it is finished with piped whipped cream and optional chocolate shavings.",
+  "tags": [
+    "dessert",
+    "cheesecake",
+    "chocolate",
+    "no-bake",
+    "oreo"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": null,
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Oreo crust",
+      "items": [
+        {
+          "original_text": "14 Oreo cookies, including the filling (about 5 oz)",
+          "name": "Oreo cookies",
+          "quantity": 14,
+          "unit": null,
+          "notes": "including the filling; about 5 oz"
+        },
+        {
+          "original_text": "3½ tbsp unsalted butter, melted (50 g)",
+          "name": "unsalted butter",
+          "quantity": 3.5,
+          "unit": "tbsp",
+          "notes": "melted; 50 g"
+        },
+        {
+          "original_text": "pinch of salt",
+          "name": "salt",
+          "quantity": 1,
+          "unit": "pinch",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "Chocolate cheesecake filling",
+      "items": [
+        {
+          "original_text": "7 oz dark chocolate, 70% cocoa, finely chopped (200 g)",
+          "name": "dark chocolate",
+          "quantity": 7,
+          "unit": "oz",
+          "notes": "70% cocoa; finely chopped; 200 g"
+        },
+        {
+          "original_text": "2 tbsp unsweetened cocoa powder",
+          "name": "unsweetened cocoa powder",
+          "quantity": 2,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "2½ tbsp boiling water",
+          "name": "boiling water",
+          "quantity": 2.5,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 cup cold heavy whipping cream",
+          "name": "heavy whipping cream",
+          "quantity": 1,
+          "unit": "cup",
+          "notes": "cold"
+        },
+        {
+          "original_text": "18 oz full-fat block cream cheese, softened (500 g)",
+          "name": "cream cheese",
+          "quantity": 18,
+          "unit": "oz",
+          "notes": "full-fat block; softened; 500 g"
+        },
+        {
+          "original_text": "1 cup granulated sugar",
+          "name": "granulated sugar",
+          "quantity": 1,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1 tsp vanilla extract",
+          "name": "vanilla extract",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "Chocolate ganache",
+      "items": [
+        {
+          "original_text": "½ cup heavy whipping cream",
+          "name": "heavy whipping cream",
+          "quantity": 0.5,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "3½ oz dark chocolate, finely chopped (100 g)",
+          "name": "dark chocolate",
+          "quantity": 3.5,
+          "unit": "oz",
+          "notes": "finely chopped; 100 g"
+        }
+      ]
+    },
+    {
+      "group": "Whipped cream topping",
+      "items": [
+        {
+          "original_text": "1 cup cold heavy whipping cream",
+          "name": "heavy whipping cream",
+          "quantity": 1,
+          "unit": "cup",
+          "notes": "cold"
+        },
+        {
+          "original_text": "1 tbsp superfine sugar",
+          "name": "superfine sugar",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "¼ tsp vanilla extract",
+          "name": "vanilla extract",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "chocolate shavings, optional",
+          "name": "chocolate shavings",
+          "quantity": null,
+          "unit": null,
+          "notes": "optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Prepare the crust",
+      "items": [
+        "Line the bottom and sides of an 8-inch springform pan with parchment paper. Crush the Oreos into fine crumbs, then mix with the melted butter and salt. Press firmly into the bottom of the pan and refrigerate."
+      ]
+    },
+    {
+      "phase": "Prepare the chocolate",
+      "items": [
+        "Melt the filling chocolate in short microwave intervals, stirring frequently. Let cool until lukewarm but still fluid. In a small bowl, whisk the cocoa powder with the boiling water until smooth."
+      ]
+    },
+    {
+      "phase": "Make the filling",
+      "items": [
+        "Whip the cold cream to stiff peaks. In a separate large bowl, beat the cream cheese and sugar for about 2 minutes, until smooth. Beat in the vanilla, melted chocolate, and cocoa mixture."
+      ]
+    },
+    {
+      "phase": "Combine and chill",
+      "items": [
+        "Mix in one-third of the whipped cream to lighten the chocolate mixture. Gently fold in the remaining whipped cream until no streaks remain. Spread over the crust, smooth the top, and refrigerate for 2 hours."
+      ]
+    },
+    {
+      "phase": "Add the ganache",
+      "items": [
+        "Heat the cream until steaming and just below boiling. Pour over the chopped chocolate and let stand for 5 minutes. Stir until smooth, then cool until lukewarm and pourable. Pour over the cheesecake and gently tilt the pan to cover evenly. Refrigerate for at least 6 more hours, preferably overnight."
+      ]
+    },
+    {
+      "phase": "Decorate and serve",
+      "items": [
+        "Whip the topping cream, sugar, and vanilla to firm peaks. Unmold the cheesecake, pipe cream around the edge, and finish with chocolate shavings. Slice with a warm knife, wiping it clean between cuts."
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe with quantities is the caption on Recipes Hurry's Facebook reel.",
+    "This is a different recipe from Aisha's Triple Chocolate Cheesecake with Oreo Crust (Bakeandbehold), which did not include a written recipe in its caption.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1E8m7V62Um/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count or yield. The method uses a parchment-lined 8-inch springform pan."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep, cook, or total times. The crust is refrigerated with no time given. The filling chills for 2 hours. The ganache stands 5 minutes after the hot cream is poured, then the cake refrigerates at least 6 more hours, preferably overnight. The cream cheese and sugar are beaten about 2 minutes. Those details are in the steps; no overall time is listed."
+    },
+    {
+      "severity": "low",
+      "text": "The filling chocolate is specified as 70% cocoa. The ganache lists 3½ oz dark chocolate (100 g) with no cacao percentage."
+    },
+    {
+      "severity": "low",
+      "text": "The introduction mentions chocolate curls, while the ingredient list and finishing step say optional chocolate shavings, with no amount."
+    },
+    {
+      "severity": "low",
+      "text": "The filling chocolate is melted in \"short microwave intervals,\" with no time given for each interval."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/RecipesHurry/videos/rich-no-bake-chocolate-cheesecakean-oreo-cookie-crust-creamy-dark-chocolate-fill/2150332859690844/"
+  },
+  "date_added": "2026-12-07"
+}

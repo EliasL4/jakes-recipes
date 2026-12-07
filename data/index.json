@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-06",
-  "count": 17,
+  "updated": "2026-12-07",
+  "count": 18,
   "recipes": [
+    {
+      "id": "rich-no-bake-chocolate-cheesecake",
+      "title": "Rich No-Bake Chocolate Cheesecake",
+      "summary": "A no-bake cheesecake with an Oreo crust, a dark-chocolate cream-cheese filling lightened with whipped cream, and a ganache topping. After a long chill, it is finished with piped whipped cream and optional chocolate shavings.",
+      "tags": [
+        "dessert",
+        "cheesecake",
+        "chocolate",
+        "no-bake",
+        "oreo"
+      ],
+      "total_time": null,
+      "source_site": "Recipes Hurry",
+      "source_url": "https://www.facebook.com/RecipesHurry/videos/rich-no-bake-chocolate-cheesecakean-oreo-cookie-crust-creamy-dark-chocolate-fill/2150332859690844/",
+      "date_added": "2026-12-07",
+      "url": "recipes/rich-no-bake-chocolate-cheesecake.html",
+      "data": "data/recipes/rich-no-bake-chocolate-cheesecake.json"
+    },
     {
       "id": "spaghetti-alla-carbonara",
       "title": "Spaghetti alla Carbonara",
