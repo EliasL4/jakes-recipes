@@ -1,0 +1,221 @@
+{
+  "id": "triple-chocolate-cheesecake",
+  "title": "Triple Chocolate Cheesecake with Oreo Crust",
+  "source_url": "https://www.bakeandbehold.com/chocolate-cheesecake/",
+  "source_name": "Bakeandbehold (Aisha)",
+  "source_site": "Bakeandbehold",
+  "source_author": "Aisha",
+  "summary": "A baked cheesecake with an Oreo crust (cream scraped out), a filling of melted 70% dark chocolate and bloomed cocoa folded with cream cheese and liquid heavy cream, and a hot ganache poured over the top. It bakes in a water bath at 350°F (175°C) for 25 minutes, until the center still jiggles, then chills before the ganache goes on.",
+  "tags": [
+    "dessert",
+    "cheesecake",
+    "chocolate",
+    "oreo",
+    "baked"
+  ],
+  "servings": "8",
+  "yield": "8 slices",
+  "times": {
+    "prep": "30 minutes",
+    "cook": "25 minutes",
+    "total": "5 hours 55 minutes"
+  },
+  "ingredient_groups": [
+    {
+      "group": "Crust",
+      "items": [
+        {
+          "original_text": "300 g Oreo cookies, cream removed, finely ground (weighed without the cream)",
+          "name": "Oreo cookies",
+          "quantity": 300,
+          "unit": "g",
+          "notes": "cream removed; finely ground; weighed without the cream"
+        },
+        {
+          "original_text": "100 g unsalted butter, melted (7 tbsp)",
+          "name": "unsalted butter",
+          "quantity": 100,
+          "unit": "g",
+          "notes": "melted; 7 tbsp"
+        }
+      ]
+    },
+    {
+      "group": "Cheesecake filling",
+      "items": [
+        {
+          "original_text": "680 g cream cheese, room temperature (24 oz)",
+          "name": "cream cheese",
+          "quantity": 680,
+          "unit": "g",
+          "notes": "room temperature; 24 oz"
+        },
+        {
+          "original_text": "150 g granulated sugar (¾ cup)",
+          "name": "granulated sugar",
+          "quantity": 150,
+          "unit": "g",
+          "notes": "¾ cup"
+        },
+        {
+          "original_text": "3 large eggs (room temperature)",
+          "name": "eggs",
+          "quantity": 3,
+          "unit": null,
+          "notes": "large; room temperature"
+        },
+        {
+          "original_text": "1.5 tsp pure vanilla extract",
+          "name": "pure vanilla extract",
+          "quantity": 1.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1.5 tbsp cornstarch",
+          "name": "cornstarch",
+          "quantity": 1.5,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1.5 tbsp cocoa powder",
+          "name": "cocoa powder",
+          "quantity": 1.5,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 pinch salt",
+          "name": "salt",
+          "quantity": 1,
+          "unit": "pinch",
+          "notes": null
+        },
+        {
+          "original_text": "200 g 70% dark chocolate, melted (7 oz)",
+          "name": "dark chocolate",
+          "quantity": 200,
+          "unit": "g",
+          "notes": "70%; melted; 7 oz"
+        },
+        {
+          "original_text": "120 ml heavy cream (½ cup, liquid, not whipped)",
+          "name": "heavy cream",
+          "quantity": 120,
+          "unit": "ml",
+          "notes": "½ cup; liquid, not whipped"
+        }
+      ]
+    },
+    {
+      "group": "Chocolate ganache",
+      "items": [
+        {
+          "original_text": "80 g semi-sweet chocolate (about ½ cup)",
+          "name": "semi-sweet chocolate",
+          "quantity": 80,
+          "unit": "g",
+          "notes": "about ½ cup"
+        },
+        {
+          "original_text": "80 g heavy whipping cream (⅓ cup)",
+          "name": "heavy whipping cream",
+          "quantity": 80,
+          "unit": "g",
+          "notes": "⅓ cup"
+        },
+        {
+          "original_text": "1 tbsp butter",
+          "name": "butter",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Make the Oreo crust",
+      "items": [
+        "Grind the Oreos (cream removed) very finely and mix with the melted butter. Press firmly over the bottom and up the sides of a 9-inch springform pan, then cut across the top of the crumb with a sharp knife for an even rim. Refrigerate until the filling is ready."
+      ]
+    },
+    {
+      "phase": "Melt the chocolate and bloom the cocoa",
+      "items": [
+        "Melt the dark chocolate, then stir in the cocoa powder to bloom it. Set aside."
+      ]
+    },
+    {
+      "phase": "Mix the cream cheese base",
+      "items": [
+        "Whisk the cream cheese, sugar, cornstarch and salt on low until there are no lumps."
+      ]
+    },
+    {
+      "phase": "Add the vanilla and eggs",
+      "items": [
+        "Add the vanilla, then add the eggs one at a time, whisking on low between each."
+      ]
+    },
+    {
+      "phase": "Fold in the chocolate, then the cream",
+      "items": [
+        "Add the chocolate and cocoa mixture and fold until well combined. Add the heavy cream and fold until well combined."
+      ]
+    },
+    {
+      "phase": "Bake in a water bath",
+      "items": [
+        "Pour the filling over the crust. Wrap the outside of the pan in foil, set it in a larger pan and pour in hot water for a water bath. Bake at 350°F (175°C) for 25 minutes, until the center is still jiggly."
+      ]
+    },
+    {
+      "phase": "Cool, then chill",
+      "items": [
+        "Leave at room temperature until fully cooled, then refrigerate overnight or at least 3 hours."
+      ]
+    },
+    {
+      "phase": "Pour the hot ganache",
+      "items": [
+        "Make the ganache: heat the cream, chocolate and butter and whisk until smooth and glossy. Pour it over the chilled cheesecake while hot and tilt the pan around so it spreads into a smooth layer. Chill until set, then slice."
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe is the recipe card on Bakeandbehold, by Aisha. The page is titled \"Triple Chocolate Cheesecake (Oreo Crust and Ganache).\" The recipe card is titled \"Triple Chocolate Cheesecake.\" This is the written recipe for her Facebook reel \"Triple Chocolate Cheesecake with Oreo Crust.\"",
+    "Facebook reel (canonical): https://www.facebook.com/Bakeandbehold/videos/triple-chocolate-cheesecake-with-oreo-crustchocolate-crust-chocolate-filling-cho/3042020982809700/",
+    "Facebook reel (share link Jake sent earlier): https://www.facebook.com/share/r/1LWUbootbx/",
+    "Weigh the Oreo crumbs after removing the cream. Keep the mixer on low the whole time so you don't whip air into the batter. Pour the ganache while it's hot and tilt the pan instead of spreading it for the smoothest finish.",
+    "Store covered in the fridge for up to 5 days, or freeze (well wrapped) for up to 2 months and thaw overnight in the fridge.",
+    "For clean slices, dip a sharp knife in hot water and wipe it dry between cuts. The cheesecake in the photos is cut into 8 slices; cut 12 thinner slices for a party.",
+    "This is a different recipe from Recipes Hurry's Rich No-Bake Chocolate Cheesecake. This one is baked in a water bath in a 9-inch springform pan."
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The page header lists a total time of 6 hours (30 minutes prep and 25 minutes bake). The recipe card lists 30 minutes prep, 25 minutes cook, 5 hours cool and chill, and a total of 5 hours 55 minutes. The method says to refrigerate overnight or at least 3 hours after the cake has cooled at room temperature. After the ganache is poured, the card only says to chill until set, with no time given."
+    },
+    {
+      "severity": "low",
+      "text": "The ganache lists \"1 tbsp butter\" without saying salted or unsalted. The crust uses unsalted butter."
+    },
+    {
+      "severity": "low",
+      "text": "The card does not say how to heat the ganache (stovetop, microwave, or a temperature). It only says to heat the cream, chocolate and butter and whisk until smooth and glossy, then pour it while hot."
+    },
+    {
+      "severity": "low",
+      "text": "The filling lists \"1.5 tbsp cocoa powder\" with no type (natural or Dutch-process, unsweetened or otherwise)."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.bakeandbehold.com/chocolate-cheesecake/"
+  },
+  "date_added": "2026-12-07"
+}

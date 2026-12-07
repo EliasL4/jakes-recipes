@@ -1,7 +1,25 @@
 {
   "updated": "2026-12-07",
-  "count": 18,
+  "count": 19,
   "recipes": [
+    {
+      "id": "triple-chocolate-cheesecake",
+      "title": "Triple Chocolate Cheesecake with Oreo Crust",
+      "summary": "A baked cheesecake with an Oreo crust (cream scraped out), a filling of melted 70% dark chocolate and bloomed cocoa folded with cream cheese and liquid heavy cream, and a hot ganache poured over the top. It bakes in a water bath at 350°F (175°C) for 25 minutes, until the center still jiggles, then chills before the ganache goes on.",
+      "tags": [
+        "dessert",
+        "cheesecake",
+        "chocolate",
+        "oreo",
+        "baked"
+      ],
+      "total_time": "5 hours 55 minutes",
+      "source_site": "Bakeandbehold",
+      "source_url": "https://www.bakeandbehold.com/chocolate-cheesecake/",
+      "date_added": "2026-12-07",
+      "url": "recipes/triple-chocolate-cheesecake.html",
+      "data": "data/recipes/triple-chocolate-cheesecake.json"
+    },
     {
       "id": "rich-no-bake-chocolate-cheesecake",
       "title": "Rich No-Bake Chocolate Cheesecake",
