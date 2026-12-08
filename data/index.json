@@ -1,7 +1,25 @@
 {
   "updated": "2026-12-08",
-  "count": 20,
+  "count": 21,
   "recipes": [
+    {
+      "id": "lemon-blueberry-pound-cake",
+      "title": "Lemon Blueberry Pound Cake",
+      "summary": "A lemon and blueberry pound cake baked in a bundt pan that is greased with butter and sprinkled with sugar. Lemon zest goes into the creamed butter and sugar, and cornstarch-coated blueberries are folded into the batter. A lemon icing-sugar glaze is poured over the cooled cake.",
+      "tags": [
+        "dessert",
+        "cake",
+        "pound cake",
+        "lemon",
+        "blueberry"
+      ],
+      "total_time": null,
+      "source_site": "Sweet Nest",
+      "source_url": "https://www.facebook.com/100089796347338/videos/lemon-blueberry-pound-cake-recipelemon-blueberry-pound-cakeingredients3-12-cups-/4622354874677343/",
+      "date_added": "2026-12-08",
+      "url": "recipes/lemon-blueberry-pound-cake.html",
+      "data": "data/recipes/lemon-blueberry-pound-cake.json"
+    },
     {
       "id": "homemade-reeses-pb-cups",
       "title": "Homemade Reese’s PB Cups",

@@ -1,0 +1,193 @@
+{
+  "id": "lemon-blueberry-pound-cake",
+  "title": "Lemon Blueberry Pound Cake",
+  "source_url": "https://www.facebook.com/100089796347338/videos/lemon-blueberry-pound-cake-recipelemon-blueberry-pound-cakeingredients3-12-cups-/4622354874677343/",
+  "source_name": "Sweet Nest",
+  "source_site": "Sweet Nest",
+  "source_author": "Sweet Nest",
+  "summary": "A lemon and blueberry pound cake baked in a bundt pan that is greased with butter and sprinkled with sugar. Lemon zest goes into the creamed butter and sugar, and cornstarch-coated blueberries are folded into the batter. A lemon icing-sugar glaze is poured over the cooled cake.",
+  "tags": [
+    "dessert",
+    "cake",
+    "pound cake",
+    "lemon",
+    "blueberry"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": "65 minutes",
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Cake",
+      "items": [
+        {
+          "original_text": "3 1/2 cups plain flour",
+          "name": "plain flour",
+          "quantity": 3.5,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 tsp baking soda",
+          "name": "baking soda",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/4 tsp salt",
+          "name": "salt",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 1/2 cups (340g) unsalted butter",
+          "name": "unsalted butter",
+          "quantity": 1.5,
+          "unit": "cup",
+          "notes": "340g"
+        },
+        {
+          "original_text": "1 3/4 cups sugar",
+          "name": "sugar",
+          "quantity": 1.75,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "4 eggs",
+          "name": "eggs",
+          "quantity": 4,
+          "unit": null,
+          "notes": null
+        },
+        {
+          "original_text": "1 cup buttermilk",
+          "name": "buttermilk",
+          "quantity": 1,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "2 tbsp lemon zest",
+          "name": "lemon zest",
+          "quantity": 2,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 1/2 cups fresh blueberries",
+          "name": "fresh blueberries",
+          "quantity": 1.5,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp cornstarch (for coating blueberries)",
+          "name": "cornstarch",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": "for coating blueberries"
+        }
+      ]
+    },
+    {
+      "group": "Glaze",
+      "items": [
+        {
+          "original_text": "1 1/3 cups (170g) icing sugar",
+          "name": "icing sugar",
+          "quantity": 1.3333333333333333,
+          "unit": "cup",
+          "notes": "170g"
+        },
+        {
+          "original_text": "2 tbsp lemon juice",
+          "name": "lemon juice",
+          "quantity": 2,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 tbsp milk",
+          "name": "milk",
+          "quantity": 0.5,
+          "unit": "tbsp",
+          "notes": null
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Prepare the oven and dry ingredients",
+      "items": [
+        "Pre-heat oven to 140 degrees Celsius convection or 160 degrees Celsius conventional setting.",
+        "In a bowl, sift flour, baking soda and salt. Set aside."
+      ]
+    },
+    {
+      "phase": "Make the batter",
+      "items": [
+        "In a larger bowl, cream butter, sugar and lemon zest.",
+        "Add eggs, one at a time.",
+        "Gradually add flour mixture, alternating with buttermilk. Mix until well combined.",
+        "Fold in blueberries coated with cornstarch."
+      ]
+    },
+    {
+      "phase": "Bake",
+      "items": [
+        "Grease a 24cm bundt pan with butter, then sprinkle greased area with sugar.",
+        "Transfer batter into the pan.",
+        "Bake for 65 minutes at 140 degrees Celsius convection or 160 degrees Celsius conventional oven.",
+        "Allow cake to cool."
+      ]
+    },
+    {
+      "phase": "Glaze",
+      "items": [
+        "Prepare glaze by mixing icing sugar, lemon juice and milk.",
+        "Pour glaze on top of cooled cake, letting it drip to the sides.",
+        "Allow glaze to set before slicing. Enjoy!"
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe with quantities is the caption on Sweet Nest's Facebook reel.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1CvfguYbGg/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count or yield."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep or total times. The bake is 65 minutes. It says to allow the cake to cool, and to allow the glaze to set before slicing, with no times for either."
+    },
+    {
+      "severity": "low",
+      "text": "Step 7 says to grease a 24cm bundt pan with butter, then sprinkle the greased area with sugar. Neither the butter for greasing nor the sugar for sprinkling is listed as a separate ingredient or amount."
+    },
+    {
+      "severity": "low",
+      "text": "The oven is given only in Celsius: 140 degrees Celsius convection or 160 degrees Celsius conventional. No Fahrenheit is given."
+    },
+    {
+      "severity": "low",
+      "text": "The eggs have no size, and the sugar in the cake is not specified by type (for example granulated)."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/100089796347338/videos/lemon-blueberry-pound-cake-recipelemon-blueberry-pound-cakeingredients3-12-cups-/4622354874677343/"
+  },
+  "date_added": "2026-12-08"
+}
