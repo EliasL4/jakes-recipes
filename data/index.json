@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-07",
-  "count": 19,
+  "updated": "2026-12-08",
+  "count": 20,
   "recipes": [
+    {
+      "id": "homemade-reeses-pb-cups",
+      "title": "Homemade Reese’s PB Cups",
+      "summary": "Homemade peanut butter cups made by stirring natural peanut butter, almond flour, and maple syrup into a dough, shaping it into small balls, and coating them in melted chocolate and coconut oil. They set in the freezer and extras are kept in the fridge or freezer.",
+      "tags": [
+        "dessert",
+        "candy",
+        "peanut butter",
+        "chocolate",
+        "no-bake"
+      ],
+      "total_time": null,
+      "source_site": "Mindfully Made Motherhood",
+      "source_url": "https://www.facebook.com/61560007267111/videos/homemade-reeses-pb-cups-%EF%B8%8Frecipe-below-off-comment-peanut-and-ill-send-it-over-st/1596623022154135/",
+      "date_added": "2026-12-08",
+      "url": "recipes/homemade-reeses-pb-cups.html",
+      "data": "data/recipes/homemade-reeses-pb-cups.json"
+    },
     {
       "id": "triple-chocolate-cheesecake",
       "title": "Triple Chocolate Cheesecake with Oreo Crust",

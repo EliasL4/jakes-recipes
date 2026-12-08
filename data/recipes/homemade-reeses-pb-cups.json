@@ -1,0 +1,121 @@
+{
+  "id": "homemade-reeses-pb-cups",
+  "title": "Homemade Reese’s PB Cups",
+  "source_url": "https://www.facebook.com/61560007267111/videos/homemade-reeses-pb-cups-%EF%B8%8Frecipe-below-off-comment-peanut-and-ill-send-it-over-st/1596623022154135/",
+  "source_name": "Mindfully Made Motherhood",
+  "source_site": "Mindfully Made Motherhood",
+  "source_author": "Mindfully Made Motherhood",
+  "summary": "Homemade peanut butter cups made by stirring natural peanut butter, almond flour, and maple syrup into a dough, shaping it into small balls, and coating them in melted chocolate and coconut oil. They set in the freezer and extras are kept in the fridge or freezer.",
+  "tags": [
+    "dessert",
+    "candy",
+    "peanut butter",
+    "chocolate",
+    "no-bake"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": null,
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Peanut butter cups",
+      "items": [
+        {
+          "original_text": "3/4 cup natural peanut butter",
+          "name": "natural peanut butter",
+          "quantity": 0.75,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "2/3 cup almond flour",
+          "name": "almond flour",
+          "quantity": 0.6666666666666666,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1/4 cup pure maple syrup",
+          "name": "pure maple syrup",
+          "quantity": 0.25,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 cup chocolate chips",
+          "name": "chocolate chips",
+          "quantity": 0.5,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1 teaspoon coconut oil",
+          "name": "coconut oil",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": null
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Make the filling",
+      "items": [
+        "In a mixing bowl, combine the peanut butter, almond flour, and maple syrup. Stir until smooth and dough-like.",
+        "Scoop out portions of the mixture and shape them into small ball shapes with your hands. If the dough feels too soft to handle, place it in the freezer for 5–10 minutes to firm up."
+      ]
+    },
+    {
+      "phase": "Coat in chocolate",
+      "items": [
+        "In a small saucepan over low heat, melt the chocolate and coconut oil together, stirring constantly until smooth.",
+        "Dip each peanut butter cup into the melted chocolate using a fork or spoon. Let any excess drip off, then place them on a parchment-lined tray or plate."
+      ]
+    },
+    {
+      "phase": "Set and store",
+      "items": [
+        "Transfer the chocolate-coated cups to the freezer and let them chill until fully set (about 15–20 minutes).",
+        "Store extras in the fridge or freezer."
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe with quantities is the caption on Mindfully Made Motherhood's Facebook reel.",
+    "The caption also says “Comment PEANUT and I’ll send the recipe right over!” The ingredients and instructions are already written in the caption.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1EUZwPx81j/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count or yield, and it does not give a portion size for the “small ball shapes.”"
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep, cook, or total times. The only times are optional: freeze the dough 5–10 minutes if it is too soft to handle, and freeze the coated cups about 15–20 minutes until fully set."
+    },
+    {
+      "severity": "low",
+      "text": "The chocolate chips are not specified as milk, semi-sweet, or dark."
+    },
+    {
+      "severity": "low",
+      "text": "The dough is shaped into “small ball shapes,” and the next step calls them “peanut butter cups.” The source does not say to flatten them or press them into a cup shape."
+    },
+    {
+      "severity": "low",
+      "text": "Storage says to keep extras in the fridge or freezer, with no length of time."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/61560007267111/videos/homemade-reeses-pb-cups-%EF%B8%8Frecipe-below-off-comment-peanut-and-ill-send-it-over-st/1596623022154135/"
+  },
+  "date_added": "2026-12-08"
+}
