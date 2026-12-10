@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-08",
-  "count": 21,
+  "updated": "2026-12-09",
+  "count": 22,
   "recipes": [
+    {
+      "id": "triple-chocolate-cheesecake-in-bloom-bakery",
+      "title": "Triple Chocolate Cheesecake (In Bloom Bakery)",
+      "summary": "A baked chocolate cheesecake on a baked Oreo crust, made in a 9-inch springform pan set in a water bath. The filling combines cream cheese, cocoa, and melted 60% dark chocolate, with sour cream, eggs, and egg yolks. After a long chill, a chocolate ganache is spread on top and swirls of whipped chocolate ganache are piped around the edge.",
+      "tags": [
+        "dessert",
+        "cheesecake",
+        "chocolate",
+        "oreo",
+        "baked"
+      ],
+      "total_time": "10 hours",
+      "source_site": "In Bloom Bakery",
+      "source_url": "https://inbloombakery.com/chocolate-cheesecake-with-chocolate-ganache/",
+      "date_added": "2026-12-09",
+      "url": "recipes/triple-chocolate-cheesecake-in-bloom-bakery.html",
+      "data": "data/recipes/triple-chocolate-cheesecake-in-bloom-bakery.json"
+    },
     {
       "id": "lemon-blueberry-pound-cake",
       "title": "Lemon Blueberry Pound Cake",
