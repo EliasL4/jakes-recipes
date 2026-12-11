@@ -1,7 +1,25 @@
 {
   "updated": "2026-12-11",
-  "count": 23,
+  "count": 24,
   "recipes": [
+    {
+      "id": "creamy-tomato-soup-with-grilled-cheese",
+      "title": "Creamy Tomato Soup with Grilled Cheese",
+      "summary": "Tomatoes, red bell pepper, onion, and whole garlic bulbs are roasted until soft, then blended with pan juices, water, and tomato paste and strained until silky. Cream, sugar, lemon juice, and seasonings finish the soup. It is served with grilled cheese sandwiches layered with mozzarella and American or cheddar, fried in butter until golden.",
+      "tags": [
+        "soup",
+        "tomato",
+        "grilled cheese",
+        "sandwich",
+        "lunch"
+      ],
+      "total_time": null,
+      "source_site": "Zach Choi ASMR",
+      "source_url": "https://www.facebook.com/ZachChoiASMR/videos/creamy-tomato-soup-with-grilled-cheese-prep-15-mins-cook-1-hr-10-mins-servings-2/1182592944224308/",
+      "date_added": "2026-12-11",
+      "url": "recipes/creamy-tomato-soup-with-grilled-cheese.html",
+      "data": "data/recipes/creamy-tomato-soup-with-grilled-cheese.json"
+    },
     {
       "id": "chocolate-bread",
       "title": "Chocolate Bread",

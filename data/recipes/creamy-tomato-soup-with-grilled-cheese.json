@@ -1,0 +1,254 @@
+{
+  "id": "creamy-tomato-soup-with-grilled-cheese",
+  "title": "Creamy Tomato Soup with Grilled Cheese",
+  "source_url": "https://www.facebook.com/ZachChoiASMR/videos/creamy-tomato-soup-with-grilled-cheese-prep-15-mins-cook-1-hr-10-mins-servings-2/1182592944224308/",
+  "source_name": "Zach Choi ASMR",
+  "source_site": "Zach Choi ASMR",
+  "source_author": "Zach Choi ASMR",
+  "summary": "Tomatoes, red bell pepper, onion, and whole garlic bulbs are roasted until soft, then blended with pan juices, water, and tomato paste and strained until silky. Cream, sugar, lemon juice, and seasonings finish the soup. It is served with grilled cheese sandwiches layered with mozzarella and American or cheddar, fried in butter until golden.",
+  "tags": [
+    "soup",
+    "tomato",
+    "grilled cheese",
+    "sandwich",
+    "lunch"
+  ],
+  "servings": "2",
+  "yield": "2 servings",
+  "times": {
+    "prep": "15 mins",
+    "cook": "1 hr 10 mins",
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Roasted Vegetables",
+      "items": [
+        {
+          "original_text": "3 large ripe tomatoes, quartered (about 1 1/4 lbs)",
+          "name": "ripe tomatoes",
+          "quantity": 3,
+          "unit": null,
+          "notes": "large; quartered; about 1 1/4 lbs"
+        },
+        {
+          "original_text": "1 red bell pepper, halved and deseeded",
+          "name": "red bell pepper",
+          "quantity": 1,
+          "unit": null,
+          "notes": "halved and deseeded"
+        },
+        {
+          "original_text": "2 whole garlic bulbs, tops sliced off",
+          "name": "garlic bulbs",
+          "quantity": 2,
+          "unit": null,
+          "notes": "whole; tops sliced off"
+        },
+        {
+          "original_text": "1 large onion, peeled and halved",
+          "name": "onion",
+          "quantity": 1,
+          "unit": null,
+          "notes": "large; peeled and halved"
+        },
+        {
+          "original_text": "4 tbsp olive oil",
+          "name": "olive oil",
+          "quantity": 4,
+          "unit": "tbsp",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "Roasting Seasonings",
+      "items": [
+        {
+          "original_text": "1/2 tsp salt",
+          "name": "salt",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/4 tsp black pepper",
+          "name": "black pepper",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 tsp garlic powder",
+          "name": "garlic powder",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 tsp onion powder",
+          "name": "onion powder",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "Soup Base & Finishing",
+      "items": [
+        {
+          "original_text": "1/2 cup water",
+          "name": "water",
+          "quantity": 0.5,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp tomato paste",
+          "name": "tomato paste",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "2/3 cup heavy cream",
+          "name": "heavy cream",
+          "quantity": 0.6666666666666666,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp sugar",
+          "name": "sugar",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 lemon, juiced",
+          "name": "lemon",
+          "quantity": 0.5,
+          "unit": null,
+          "notes": "juiced"
+        },
+        {
+          "original_text": "1 tsp salt (plus up to 1/2 tsp to taste)",
+          "name": "salt",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": "plus up to 1/2 tsp to taste"
+        },
+        {
+          "original_text": "1 tsp garlic powder",
+          "name": "garlic powder",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 1/2 tsp onion powder",
+          "name": "onion powder",
+          "quantity": 1.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "2 tsp paprika powder",
+          "name": "paprika powder",
+          "quantity": 2,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "3/4 tsp black pepper",
+          "name": "black pepper",
+          "quantity": 0.75,
+          "unit": "tsp",
+          "notes": null
+        }
+      ]
+    },
+    {
+      "group": "Grilled Cheese Sandwiches",
+      "items": [
+        {
+          "original_text": "4 slices rustic or sourdough sandwich bread",
+          "name": "rustic or sourdough sandwich bread",
+          "quantity": 4,
+          "unit": "slices",
+          "notes": null
+        },
+        {
+          "original_text": "1 1/2 cups grated mozzarella",
+          "name": "mozzarella",
+          "quantity": 1.5,
+          "unit": "cup",
+          "notes": "grated"
+        },
+        {
+          "original_text": "2 slices American or cheddar cheese (halved to overlap)",
+          "name": "American or cheddar cheese",
+          "quantity": 2,
+          "unit": "slices",
+          "notes": "halved to overlap"
+        },
+        {
+          "original_text": "3 1/2 tbsp softened butter",
+          "name": "butter",
+          "quantity": 3.5,
+          "unit": "tbsp",
+          "notes": "softened"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Roast the vegetables",
+      "items": [
+        "Preheat oven to 400°F. Place tomatoes, red bell pepper, onion (cut-side down), and garlic bulbs in a large roasting dish. Drizzle with olive oil, sprinkle with the roasting seasonings, and toss to coat.",
+        "Roast for about 1 hour until very soft and lightly browned, checking at 45 mins so the garlic doesn’t burn."
+      ]
+    },
+    {
+      "phase": "Blend and finish the soup",
+      "items": [
+        "Squeeze roasted garlic cloves from their skins into a blender with the roasted vegetables, pan juices, water, and tomato paste. Blend until completely smooth.",
+        "Strain soup through a fine-mesh sieve into a pot, pressing solids with a spoon for a silky texture.",
+        "Stir in heavy cream, sugar, lemon juice, and the remaining soup seasonings. Warm gently over low heat, adjusting salt to taste."
+      ]
+    },
+    {
+      "phase": "Make the grilled cheese",
+      "items": [
+        "Layer grated mozzarella, sliced cheese, and more mozzarella between bread slices. Spread softened butter across the outer sides of each sandwich.",
+        "Fry in a skillet over medium heat for 2-3 mins per side until golden and crispy, covering briefly if needed to melt the cheese. Slice diagonally and serve hot with the soup."
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe with quantities is the caption on Zach Choi ASMR's Facebook reel.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1CY43GvxdQ/"
+  ],
+  "flags": [
+    {
+      "severity": "low",
+      "text": "The caption gives prep 15 mins and cook 1 hr 10 mins, but no total time."
+    },
+    {
+      "severity": "low",
+      "text": "\"2 slices American or cheddar cheese (halved to overlap)\" does not say how the halved slices are arranged, only that they are halved to overlap."
+    },
+    {
+      "severity": "low",
+      "text": "The oven temperature is given only as 400°F. No Celsius is given."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/ZachChoiASMR/videos/creamy-tomato-soup-with-grilled-cheese-prep-15-mins-cook-1-hr-10-mins-servings-2/1182592944224308/"
+  },
+  "date_added": "2026-12-11"
+}
