@@ -1,0 +1,176 @@
+{
+  "id": "chocolate-bread",
+  "title": "Chocolate Bread",
+  "source_url": "https://www.facebook.com/61579961336581/videos/chocolate-bread-perfect-chocolate-pastry-ingredients-1-cup-warm-milk-1-cup-water/1578763870009471/",
+  "source_name": "Mutfakfirinim",
+  "source_site": "Mutfakfirinim",
+  "source_author": "Mutfakfirinim",
+  "summary": "A yeast dough of warm milk, water, oil, sugar, and flour is left to rise, then divided into 10 balls. Each ball is rolled out, filled with chocolate spread, and folded into a half-moon. The pastries are brushed with egg yolk and milk, topped with chopped hazelnuts, and baked until golden.",
+  "tags": [
+    "bread",
+    "pastry",
+    "chocolate",
+    "baking",
+    "yeast"
+  ],
+  "servings": null,
+  "yield": "10",
+  "times": {
+    "prep": null,
+    "cook": "about 20 minutes",
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Dough",
+      "items": [
+        {
+          "original_text": "1 cup warm milk",
+          "name": "milk",
+          "quantity": 1,
+          "unit": "cup",
+          "notes": "warm"
+        },
+        {
+          "original_text": "1 cup water",
+          "name": "water",
+          "quantity": 1,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 cup vegetable oil",
+          "name": "vegetable oil",
+          "quantity": 0.5,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "2 tbsp sugar",
+          "name": "sugar",
+          "quantity": 2,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 packet instant yeast",
+          "name": "instant yeast",
+          "quantity": 1,
+          "unit": "packet",
+          "notes": null
+        },
+        {
+          "original_text": "1.5 tsp salt",
+          "name": "salt",
+          "quantity": 1.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "5 cups flour (add gradually)",
+          "name": "flour",
+          "quantity": 5,
+          "unit": "cup",
+          "notes": "add gradually"
+        }
+      ]
+    },
+    {
+      "group": "For the filling",
+      "items": [
+        {
+          "original_text": "Chocolate spread (or your favorite jam, hazelnut spread, etc.)",
+          "name": "chocolate spread",
+          "quantity": null,
+          "unit": null,
+          "notes": "or your favorite jam, hazelnut spread, etc."
+        }
+      ]
+    },
+    {
+      "group": "Topping",
+      "items": [
+        {
+          "original_text": "1 egg yolk mixed with 1 tbsp milk",
+          "name": "egg yolk",
+          "quantity": 1,
+          "unit": null,
+          "notes": "mixed with 1 tbsp milk"
+        },
+        {
+          "original_text": "1 tbsp milk",
+          "name": "milk",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": "mixed with 1 egg yolk"
+        },
+        {
+          "original_text": "Chopped hazelnuts for decoration",
+          "name": "hazelnuts",
+          "quantity": null,
+          "unit": null,
+          "notes": "chopped; for decoration"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Make and rise the dough",
+      "items": [
+        "Knead the ingredients into a smooth dough and leave it to rise at room temperature for 1 hour."
+      ]
+    },
+    {
+      "phase": "Shape",
+      "items": [
+        "Divide the dough into 10 equal balls, cover them on the counter, and let them rest for 5–10 minutes.",
+        "Roll each ball into a round shape about 0.5 cm thick. Spread chocolate on one half and fold it over into a half-moon shape.",
+        "Cut and shape as shown in the video, then place on a baking tray."
+      ]
+    },
+    {
+      "phase": "Proof, top, and bake",
+      "items": [
+        "Let them proof on the tray for 15–20 minutes. Brush with the egg yolk and milk mixture, and top with hazelnuts.",
+        "Bake in a preheated oven at 200°C (400°F), conventional mode (no fan), for about 20 minutes until golden brown. Adjust baking time based on your oven."
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe with quantities is the caption on Mutfakfirinim's Facebook reel. The caption is headed \"CHOCOLATE BREAD\" and also calls it \"PERFECT CHOCOLATE PASTRY.\"",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1FdP96gfg3/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "Step 4 says \"Cut and shape as shown in the video,\" with no written description of the cuts or the final shape. That step was not filled in from the video."
+    },
+    {
+      "severity": "medium",
+      "text": "The chocolate spread filling has no amount, and the chopped hazelnuts have no amount."
+    },
+    {
+      "severity": "medium",
+      "text": "\"1 packet instant yeast\" gives no weight. Packet sizes vary."
+    },
+    {
+      "severity": "low",
+      "text": "The source does not give a serving count. The method divides the dough into 10 equal balls."
+    },
+    {
+      "severity": "low",
+      "text": "The source does not give prep or total times. The dough rises 1 hour, the balls rest 5–10 minutes, they proof 15–20 minutes, and they bake about 20 minutes."
+    },
+    {
+      "severity": "low",
+      "text": "The flour is not specified by type, and the dough step does not say whether to mix the ingredients in any particular order before kneading."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/61579961336581/videos/chocolate-bread-perfect-chocolate-pastry-ingredients-1-cup-warm-milk-1-cup-water/1578763870009471/"
+  },
+  "date_added": "2026-12-11"
+}

@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-09",
-  "count": 22,
+  "updated": "2026-12-11",
+  "count": 23,
   "recipes": [
+    {
+      "id": "chocolate-bread",
+      "title": "Chocolate Bread",
+      "summary": "A yeast dough of warm milk, water, oil, sugar, and flour is left to rise, then divided into 10 balls. Each ball is rolled out, filled with chocolate spread, and folded into a half-moon. The pastries are brushed with egg yolk and milk, topped with chopped hazelnuts, and baked until golden.",
+      "tags": [
+        "bread",
+        "pastry",
+        "chocolate",
+        "baking",
+        "yeast"
+      ],
+      "total_time": null,
+      "source_site": "Mutfakfirinim",
+      "source_url": "https://www.facebook.com/61579961336581/videos/chocolate-bread-perfect-chocolate-pastry-ingredients-1-cup-warm-milk-1-cup-water/1578763870009471/",
+      "date_added": "2026-12-11",
+      "url": "recipes/chocolate-bread.html",
+      "data": "data/recipes/chocolate-bread.json"
+    },
     {
       "id": "triple-chocolate-cheesecake-in-bloom-bakery",
       "title": "Triple Chocolate Cheesecake (In Bloom Bakery)",
