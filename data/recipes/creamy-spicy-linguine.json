@@ -1,0 +1,172 @@
+{
+  "id": "creamy-spicy-linguine",
+  "title": "Creamy Spicy Linguine",
+  "source_url": "https://www.facebook.com/100063279676945/videos/creamy-spicy-linguine-ingredients8-oz-linguine-3-large-egg-yolks-room-temperatur/1824443212173072/",
+  "source_name": "Im’s foodstory",
+  "source_site": "Im’s foodstory",
+  "source_author": "Im’s foodstory",
+  "summary": "Linguine is tossed in a sauce of garlic, tomato paste, Calabrian chili paste, and heavy cream. Off the heat, a mixture of egg yolks, Parmesan, and black pepper is stirred in, then reserved pasta water is added until the sauce turns smooth and glossy. Extra Parmesan and black pepper finish the dish.",
+  "tags": [
+    "pasta",
+    "linguine",
+    "spicy",
+    "dinner",
+    "creamy"
+  ],
+  "servings": null,
+  "yield": null,
+  "times": {
+    "prep": null,
+    "cook": null,
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Ingredients",
+      "items": [
+        {
+          "original_text": "8 oz linguine",
+          "name": "linguine",
+          "quantity": 8,
+          "unit": "oz",
+          "notes": null
+        },
+        {
+          "original_text": "3 large egg yolks, room temperature",
+          "name": "egg yolks",
+          "quantity": 3,
+          "unit": null,
+          "notes": "large; room temperature"
+        },
+        {
+          "original_text": "1/2 cup freshly grated Parmesan cheese, plus more for serving",
+          "name": "Parmesan cheese",
+          "quantity": 0.5,
+          "unit": "cup",
+          "notes": "freshly grated; plus more for serving"
+        },
+        {
+          "original_text": "1/2 cup heavy cream",
+          "name": "heavy cream",
+          "quantity": 0.5,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp tomato paste",
+          "name": "tomato paste",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "3–4 cloves garlic, finely minced",
+          "name": "garlic",
+          "quantity": 3,
+          "unit": "cloves",
+          "notes": "to 4 cloves; finely minced"
+        },
+        {
+          "original_text": "1–2 tbsp Calabrian chili paste (adjust to taste)",
+          "name": "Calabrian chili paste",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": "to 2 tbsp; adjust to taste"
+        },
+        {
+          "original_text": "2 tbsp unsalted butter",
+          "name": "unsalted butter",
+          "quantity": 2,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp olive oil",
+          "name": "olive oil",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 cup reserved pasta water",
+          "name": "reserved pasta water",
+          "quantity": 1,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 tsp freshly cracked black pepper",
+          "name": "black pepper",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": "freshly cracked"
+        },
+        {
+          "original_text": "Salt, to taste",
+          "name": "salt",
+          "quantity": null,
+          "unit": null,
+          "notes": "to taste"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Cook the linguine",
+      "items": [
+        "Bring a large pot of salted water to a boil. Cook the linguine until al dente according to package instructions. Reserve at least 1 cup of pasta water before draining."
+      ]
+    },
+    {
+      "phase": "Make the egg mixture",
+      "items": [
+        "In a bowl, whisk together the egg yolks, freshly grated Parmesan, black pepper, and a small pinch of salt until well combined. Set aside."
+      ]
+    },
+    {
+      "phase": "Make the sauce",
+      "items": [
+        "Heat olive oil and butter in a large skillet over medium-low heat. Add the minced garlic and sauté until fragrant, about 30–45 seconds.",
+        "Add the tomato paste and Calabrian chili paste and cook for 1–2 minutes, stirring continuously until it darkens slightly. Add 1/4 cup pasta water.",
+        "Pour in the heavy cream and stir until smooth. Let it gently simmer for 1–2 minutes."
+      ]
+    },
+    {
+      "phase": "Toss and finish",
+      "items": [
+        "Transfer the cooked linguine directly into the skillet. Toss until the noodles are evenly coated in the sauce.",
+        "Turn off the heat and allow the skillet to cool slightly. Slowly add the egg yolk and Parmesan mixture while continuously tossing the pasta. Gradually add reserved pasta water until the sauce becomes smooth, glossy, and beautifully coats every strand of linguine.",
+        "Finish with extra freshly grated Parmesan and freshly cracked black pepper. Serve and enjoy!"
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe with quantities is the caption on Im’s foodstory's Facebook reel. The caption title is \"Creamy spicy linguine.\"",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1Z2z97tLXr/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "The source does not give a serving count or yield."
+    },
+    {
+      "severity": "medium",
+      "text": "The source does not give prep, cook, or total times. The linguine is cooked until al dente according to package instructions, with no time given. The garlic is sautéed about 30–45 seconds. The tomato paste and chili paste cook 1–2 minutes, and the cream simmers 1–2 minutes."
+    },
+    {
+      "severity": "low",
+      "text": "Salt is listed as \"to taste,\" with no amount. The egg mixture uses \"a small pinch of salt,\" and the pasta water is salted, with no amount for the pasta water salt."
+    },
+    {
+      "severity": "low",
+      "text": "The finishing step adds \"freshly cracked black pepper\" with no amount beyond the listed 1/2 tsp freshly cracked black pepper, which is whisked into the egg mixture."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/100063279676945/videos/creamy-spicy-linguine-ingredients8-oz-linguine-3-large-egg-yolks-room-temperatur/1824443212173072/"
+  },
+  "date_added": "2026-12-11"
+}

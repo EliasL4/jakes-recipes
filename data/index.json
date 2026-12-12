@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-11",
-  "count": 24,
+  "count": 25,
   "recipes": [
     {
       "id": "creamy-tomato-soup-with-grilled-cheese",
@@ -19,6 +19,24 @@
       "date_added": "2026-12-11",
       "url": "recipes/creamy-tomato-soup-with-grilled-cheese.html",
       "data": "data/recipes/creamy-tomato-soup-with-grilled-cheese.json"
+    },
+    {
+      "id": "creamy-spicy-linguine",
+      "title": "Creamy Spicy Linguine",
+      "summary": "Linguine is tossed in a sauce of garlic, tomato paste, Calabrian chili paste, and heavy cream. Off the heat, a mixture of egg yolks, Parmesan, and black pepper is stirred in, then reserved pasta water is added until the sauce turns smooth and glossy. Extra Parmesan and black pepper finish the dish.",
+      "tags": [
+        "pasta",
+        "linguine",
+        "spicy",
+        "dinner",
+        "creamy"
+      ],
+      "total_time": null,
+      "source_site": "Im’s foodstory",
+      "source_url": "https://www.facebook.com/100063279676945/videos/creamy-spicy-linguine-ingredients8-oz-linguine-3-large-egg-yolks-room-temperatur/1824443212173072/",
+      "date_added": "2026-12-11",
+      "url": "recipes/creamy-spicy-linguine.html",
+      "data": "data/recipes/creamy-spicy-linguine.json"
     },
     {
       "id": "chocolate-bread",
