@@ -1,7 +1,26 @@
 {
-  "updated": "2026-12-11",
-  "count": 25,
+  "updated": "2026-12-13",
+  "count": 26,
   "recipes": [
+    {
+      "id": "fluffy-chocolate-chip-nutella-buns",
+      "title": "Fluffy Chocolate Chip Nutella Buns",
+      "summary": "Soft cardamom yeast buns with chocolate chips kneaded into the dough and a frozen portion of Nutella sealed inside each one. After a second rise, the buns are brushed with egg, baked until golden, and dusted with powdered sugar.",
+      "tags": [
+        "baking",
+        "buns",
+        "chocolate",
+        "nutella",
+        "dessert",
+        "yeast"
+      ],
+      "total_time": null,
+      "source_site": "Bakes with Marlene",
+      "source_url": "https://www.facebook.com/61593016614024/videos/bakemas-day-4-fluffy-chocolate-chip-nutella-buns-%EF%B8%8Fsoft-fluffy-and-buttery-buns-f/1712400583834609/",
+      "date_added": "2026-12-13",
+      "url": "recipes/fluffy-chocolate-chip-nutella-buns.html",
+      "data": "data/recipes/fluffy-chocolate-chip-nutella-buns.json"
+    },
     {
       "id": "creamy-tomato-soup-with-grilled-cheese",
       "title": "Creamy Tomato Soup with Grilled Cheese",
