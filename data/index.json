@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-13",
-  "count": 26,
+  "updated": "2026-12-14",
+  "count": 27,
   "recipes": [
+    {
+      "id": "homemade-oatmeal-cream-pies",
+      "title": "Homemade Oatmeal Cream Pies",
+      "summary": "Soft oatmeal cookies flavored with molasses and cinnamon are baked until the edges are golden, then sandwiched around a marshmallow buttercream. The dough is scooped small and flattened into discs so the finished sandwiches stay thin.",
+      "tags": [
+        "dessert",
+        "cookies",
+        "oatmeal",
+        "sandwich cookies",
+        "baking"
+      ],
+      "total_time": "45 minutes",
+      "source_site": "Crowded Kitchen",
+      "source_url": "https://www.crowdedkitchen.com/homemade-oatmeal-cream-pies/",
+      "date_added": "2026-12-14",
+      "url": "recipes/homemade-oatmeal-cream-pies.html",
+      "data": "data/recipes/homemade-oatmeal-cream-pies.json"
+    },
     {
       "id": "fluffy-chocolate-chip-nutella-buns",
       "title": "Fluffy Chocolate Chip Nutella Buns",
