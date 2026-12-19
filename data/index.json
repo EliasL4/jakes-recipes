@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-14",
-  "count": 27,
+  "updated": "2026-12-19",
+  "count": 28,
   "recipes": [
+    {
+      "id": "creme-brulee-cheesecake",
+      "title": "Crème Brûlée Cheesecake",
+      "summary": "A baked vanilla bean cheesecake on a graham cracker crust, set in an 8- or 9-inch pan in a water bath. After a long chill, sugar is sprinkled over the top and torched until it caramelizes into a hard, crackly crust.",
+      "tags": [
+        "dessert",
+        "cheesecake",
+        "creme brulee",
+        "vanilla",
+        "baked"
+      ],
+      "total_time": "2 hours",
+      "source_site": "Pies and Tacos",
+      "source_url": "https://www.piesandtacos.com/creme-brulee-cheesecake/",
+      "date_added": "2026-12-19",
+      "url": "recipes/creme-brulee-cheesecake.html",
+      "data": "data/recipes/creme-brulee-cheesecake.json"
+    },
     {
       "id": "homemade-oatmeal-cream-pies",
       "title": "Homemade Oatmeal Cream Pies",
