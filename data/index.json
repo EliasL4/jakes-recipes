@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-19",
-  "count": 28,
+  "updated": "2026-12-24",
+  "count": 29,
   "recipes": [
+    {
+      "id": "soy-garlic-fried-chicken-tenders",
+      "title": "Soy Garlic Fried Chicken Tenders",
+      "summary": "Chicken tenders marinated in seasoned buttermilk, double-coated in a seasoned flour and cornstarch breading, and fried until crisp. They are tossed in a thick soy, garlic, brown sugar, and mirin glaze and served with a chilled garlic sesame dip.",
+      "tags": [
+        "chicken",
+        "fried chicken",
+        "dinner",
+        "korean-inspired",
+        "appetizer"
+      ],
+      "total_time": null,
+      "source_site": "Zach Choi ASMR",
+      "source_url": "https://www.facebook.com/ZachChoiASMR/videos/soy-garlic-fried-chicken-tenders-prep-30-mins-cook-6-mins-serves-4ingredientschi/1856373749124741/",
+      "date_added": "2026-12-24",
+      "url": "recipes/soy-garlic-fried-chicken-tenders.html",
+      "data": "data/recipes/soy-garlic-fried-chicken-tenders.json"
+    },
     {
       "id": "creme-brulee-cheesecake",
       "title": "Crème Brûlée Cheesecake",

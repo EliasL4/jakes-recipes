@@ -1,0 +1,375 @@
+{
+  "id": "soy-garlic-fried-chicken-tenders",
+  "title": "Soy Garlic Fried Chicken Tenders",
+  "source_url": "https://www.facebook.com/ZachChoiASMR/videos/soy-garlic-fried-chicken-tenders-prep-30-mins-cook-6-mins-serves-4ingredientschi/1856373749124741/",
+  "source_name": "Zach Choi ASMR",
+  "source_site": "Zach Choi ASMR",
+  "source_author": "Zach Choi ASMR",
+  "summary": "Chicken tenders marinated in seasoned buttermilk, double-coated in a seasoned flour and cornstarch breading, and fried until crisp. They are tossed in a thick soy, garlic, brown sugar, and mirin glaze and served with a chilled garlic sesame dip.",
+  "tags": [
+    "chicken",
+    "fried chicken",
+    "dinner",
+    "korean-inspired",
+    "appetizer"
+  ],
+  "servings": "4",
+  "yield": "Serves 4",
+  "times": {
+    "prep": "30 mins",
+    "cook": "6 mins",
+    "total": null
+  },
+  "ingredient_groups": [
+    {
+      "group": "Chicken & Marinade",
+      "items": [
+        {
+          "original_text": "1 lb chicken tenders",
+          "name": "chicken tenders",
+          "quantity": 1,
+          "unit": "lb",
+          "notes": null
+        },
+        {
+          "original_text": "1 1/2 cups buttermilk",
+          "name": "buttermilk",
+          "quantity": 1.5,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp lemon juice",
+          "name": "lemon juice",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp soy sauce",
+          "name": "soy sauce",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 tsp garlic powder",
+          "name": "garlic powder",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 tsp onion powder",
+          "name": "onion powder",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 tsp ginger powder",
+          "name": "ginger powder",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/4 tsp pepper",
+          "name": "pepper",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "salt",
+          "name": "salt",
+          "quantity": null,
+          "unit": null,
+          "notes": "no amount given"
+        }
+      ]
+    },
+    {
+      "group": "Crispy Breading",
+      "items": [
+        {
+          "original_text": "1 3/4 cups flour",
+          "name": "flour",
+          "quantity": 1.75,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1/4 cup cornstarch",
+          "name": "cornstarch",
+          "quantity": 0.25,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1 1/2 tbsp baking powder",
+          "name": "baking powder",
+          "quantity": 1.5,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 tsp garlic powder",
+          "name": "garlic powder",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 tsp onion powder",
+          "name": "onion powder",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/4 tsp pepper",
+          "name": "pepper",
+          "quantity": 0.25,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "salt",
+          "name": "salt",
+          "quantity": null,
+          "unit": null,
+          "notes": "no amount given"
+        },
+        {
+          "original_text": "Neutral oil for frying",
+          "name": "neutral oil",
+          "quantity": null,
+          "unit": null,
+          "notes": "for frying; no amount given"
+        }
+      ]
+    },
+    {
+      "group": "Soy Garlic Glaze",
+      "items": [
+        {
+          "original_text": "1/2 cup low sodium soy sauce",
+          "name": "low sodium soy sauce",
+          "quantity": 0.5,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp butter",
+          "name": "butter",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/4 cup dark brown sugar",
+          "name": "dark brown sugar",
+          "quantity": 0.25,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1/4 cup mirin",
+          "name": "mirin",
+          "quantity": 0.25,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "2 tbsp honey",
+          "name": "honey",
+          "quantity": 2,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp rice vinegar",
+          "name": "rice vinegar",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp sesame oil",
+          "name": "sesame oil",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "6 cloves minced garlic",
+          "name": "garlic",
+          "quantity": 6,
+          "unit": "cloves",
+          "notes": "minced"
+        },
+        {
+          "original_text": "1 tsp grated ginger",
+          "name": "ginger",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": "grated"
+        },
+        {
+          "original_text": "1/2 tsp pepper",
+          "name": "pepper",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "Slurry: 1 tbsp cornstarch",
+          "name": "cornstarch",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": "slurry"
+        },
+        {
+          "original_text": "2 tbsp cold water",
+          "name": "water",
+          "quantity": 2,
+          "unit": "tbsp",
+          "notes": "cold; slurry"
+        }
+      ]
+    },
+    {
+      "group": "Cooling Garlic Sesame Dip",
+      "items": [
+        {
+          "original_text": "1/2 cup mayo",
+          "name": "mayo",
+          "quantity": 0.5,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1/4 cup sour cream",
+          "name": "sour cream",
+          "quantity": 0.25,
+          "unit": "cup",
+          "notes": null
+        },
+        {
+          "original_text": "1 tbsp buttermilk",
+          "name": "buttermilk",
+          "quantity": 1,
+          "unit": "tbsp",
+          "notes": null
+        },
+        {
+          "original_text": "1 tsp garlic powder",
+          "name": "garlic powder",
+          "quantity": 1,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 tsp toasted sesame oil",
+          "name": "toasted sesame oil",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 tsp toasted sesame seeds",
+          "name": "toasted sesame seeds",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "1/2 tsp pepper",
+          "name": "pepper",
+          "quantity": 0.5,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "3/4 tsp lemon juice",
+          "name": "lemon juice",
+          "quantity": 0.75,
+          "unit": "tsp",
+          "notes": null
+        },
+        {
+          "original_text": "salt",
+          "name": "salt",
+          "quantity": null,
+          "unit": null,
+          "notes": "no amount given"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "phase": "Marinate Chicken",
+      "items": [
+        "Whisk buttermilk, lemon juice, soy sauce, garlic powder, onion powder, ginger powder, pepper, and salt. Submerge tenders, cover, and chill for 30 mins."
+      ]
+    },
+    {
+      "phase": "Breading & Glaze",
+      "items": [
+        "Whisk dry flour, cornstarch, baking powder, and spices in a dish.",
+        "In a saucepan over medium, simmer soy sauce, butter, brown sugar, mirin, honey, rice vinegar, sesame oil, garlic, ginger, and pepper. Stir in cornstarch-water slurry and simmer 2-3 mins until thick."
+      ]
+    },
+    {
+      "phase": "Dredge & Rest",
+      "items": [
+        "Lightly coat dry tender in flour, dip in buttermilk, and coat in flour again, cupping firmly to keep shape. Rest on a wire rack for 10-15 mins."
+      ]
+    },
+    {
+      "phase": "Fry & Serve",
+      "items": [
+        "Fry tenders in 350F oil for 4-6 mins until internal temp hits 165F. Drain under heat lamp.",
+        "Whisk dip ingredients until smooth. Toss tenders in glaze and serve hot with chilled dip!"
+      ]
+    }
+  ],
+  "notes": [
+    "The written recipe with quantities is the caption on Zach Choi ASMR's Facebook reel.",
+    "Facebook reel (share link): https://www.facebook.com/share/r/1GoPrPFLqt/"
+  ],
+  "flags": [
+    {
+      "severity": "medium",
+      "text": "Salt is listed in the marinade, the breading, and the dip, but no amount is given for any of them."
+    },
+    {
+      "severity": "medium",
+      "text": "Step 3 says \"Lightly coat dry tender in flour, dip in buttermilk.\" The tenders are marinated in buttermilk, so \"dry\" is unclear, and the step doesn't say whether the buttermilk for dipping is leftover marinade or extra buttermilk."
+    },
+    {
+      "severity": "low",
+      "text": "Step 4 says \"Drain under heat lamp,\" with no explanation."
+    },
+    {
+      "severity": "low",
+      "text": "The header lists cook 6 mins, while the fry time is 4-6 mins. No total time is given. The marinade chills 30 mins and the breaded tenders rest 10-15 mins."
+    },
+    {
+      "severity": "low",
+      "text": "Neutral oil for frying has no amount. The flour type is not specified. The glaze butter is not specified as salted or unsalted."
+    },
+    {
+      "severity": "low",
+      "text": "The dip is called \"Cooling Garlic Sesame Dip\" and served \"chilled,\" but no chilling time is given."
+    }
+  ],
+  "images": {
+    "embedded": [],
+    "note": "No site photos downloaded or embedded (rights unclear). Photos are on the source page.",
+    "source_photos_url": "https://www.facebook.com/ZachChoiASMR/videos/soy-garlic-fried-chicken-tenders-prep-30-mins-cook-6-mins-serves-4ingredientschi/1856373749124741/"
+  },
+  "date_added": "2026-12-24"
+}
